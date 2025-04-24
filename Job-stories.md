@@ -1,7 +1,13 @@
 Thomas:
+Wanneer ik een concert leuk vind (situatie) wil ik Deze op kunnen slaan (motivatie) zodat ik deze makkelijk terug kan vinden (doel)
 
+Wanneer ik met iemand ben gematigde om samen naar een concert te gaan (situatie) wil ik met deze persoon kunnen chatten (motivatie) zodat ik een plek wil afspreken voordat we het concert in gaan (doel)
 
+Wanneer ik met iemand ben gematcht (situatie) wil ik deze persoon toe kunnen voegen als vriend (motivatie) zodat we later weer samen naar een concert kunnen gaan(doel)
 
+Wanneer ik opzoek ben naar een concert (situatie) wil ik aan kunnen geven of ik wil zitten of staan (motivatie) zodat ik mijn voorkeurs plek heb tijdens het festival(doel)
+
+Wanneer ik met iemand match (situatie) wil ik deze kunnen afwijzen (motivatie) zodat ik niet met iemand naar een concert ga die voor mij geen match lijkt(doel)
 
 
 Eyso:
