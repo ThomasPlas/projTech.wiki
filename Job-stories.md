@@ -25,3 +25,26 @@ zodat ik op de hoogte blijf van alles wat ik moet weten om mijn tickets op tijd 
 Wanneer ik niet alleen naar een concert wil gaan,
 wil ik een groep kunnen starten of me kunnen aansluiten bij een bestaande groep van gebruikers die naar hetzelfde concert gaan,
 zodat ik samen met anderen kan genieten van het evenement en de ervaring kan delen.
+
+
+Tessa:
+
+Wanneer ik een match heb met iemand,
+wil ik kunnen zien welke andere artiesten diegene leuk vindt, wat hun volgende concerten zijn en vanaf waar ze moeten reizen,
+zodat ik kan bepalen of het een goede match is en wij samen naar het concert kunnen gaan.
+
+Wanneer er een concert van mijn favoriete artiest aankomt,
+wil ik een melding ontvangen,
+zodat ik er op tijd bij ben en kan zien wie er ook interesse heeft.
+
+Wanneer ik iemand voor het eerst ontmoet via de app,
+wil ik kunnen zien of ze eerder met anderen naar concerten zijn geweest en hoe ze zijn beoordeeld,
+zodat ik me veiliger voel en meer vertrouwen heb in de ontmoeting.
+
+Wanneer ik iemands profiel bekijk,
+wil ik kunnen zien naar welke concerten ze al zijn geweest,
+zodat ik een beter beeld krijg van hun muzieksmaak en ervaring.
+
+Wanneer ik niet per se 1-op-1 wil afspreken,
+wil ik me kunnen aansluiten bij een groep mensen die ook naar het concert gaat,
+zodat ik me minder ongemakkelijk voel en in een gezellige sfeer terechtkom.
