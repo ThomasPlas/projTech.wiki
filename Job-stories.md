@@ -55,3 +55,26 @@ zodat ik een beter beeld krijg van hun muzieksmaak en ervaring.
 Wanneer ik niet per se 1-op-1 wil afspreken,
 wil ik me kunnen aansluiten bij een groep mensen die ook naar het concert gaat,
 zodat ik me minder ongemakkelijk voel en in een gezellige sfeer terechtkom.
+
+
+# Lynn:
+
+Wanneer ik een concert vind die mij leuk lijkt,
+wil ik in contact komen met anderen die dit ook vinden,
+zodat ik niet in mijn eentje hoef te gaan.
+
+Wanneer ik ben gematched,
+wil ik meer te weten komen over die persoon en met ze kunnen praten,
+zodat ik ze leer kennen en er een gezellige sfeer is.
+
+Wanneer ik aangeef dat ik naar een concert wil,
+wil ik kunnen zien wie nog meer geïnteresseerd zijn,
+zodat ik met een groep kan gaan i.p.v. met z'n tweeën. 
+
+Wanneer ik een match met iemand heb,
+wil ik deze zelf nog kunnen weigeren/accepteren voordat hij definitief wordt gemaakt,
+zodat ik geen contact leg met mensen waarmee ik dat niet wil.
+
+Wanneer ik bij iemand naar voren kom als een potentiële match,
+wil ik niet dat er allerlei gevoelige persoonsgegevens (woonplaats, exacte leeftijd, ect) bekend worden gemaakt maar wil ik dat deze in de achtergrond worden gebruikt om matches te vinden,
+zodat mijn gegevens veilig zijn tegen onbekenden.
