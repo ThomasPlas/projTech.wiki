@@ -78,3 +78,26 @@ zodat ik geen contact leg met mensen waarmee ik dat niet wil.
 Wanneer ik bij iemand naar voren kom als een potentiële match,
 wil ik niet dat er allerlei gevoelige persoonsgegevens (woonplaats, exacte leeftijd, ect) bekend worden gemaakt maar wil ik dat deze in de achtergrond worden gebruikt om matches te vinden,
 zodat mijn gegevens veilig zijn tegen onbekenden.
+
+
+# Juriën:
+
+Wanneer ik een match heb, 
+wil ik deze op kunnen slaan, 
+zodat ik die persoon later terug kan vinden.
+
+Wanneer ik een match heb, 
+wil ik deze persoon een bericht kunnen sturen, 
+zodat ik hiermee kan afspreken.
+
+Wanneer ik de app gebruik, 
+wil ik mijn voorkeuren op kunnen geven, 
+zodat de suggesties die ik krijg relevant zijn
+
+Wanneer ik een match heb, 
+wil ik weten of die gene al kaartjes heeft of niet, 
+zodat ik weet of er nog kaarten verkochten moeten worden.
+
+Wanneer ik zoek naar evenementen, 
+wil ik kunnen filteren op locatie, 
+zodat ik evenementen bij mij in de buurt kan vinden
