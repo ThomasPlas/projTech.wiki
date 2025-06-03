@@ -3,6 +3,8 @@ Er waren groepjes gemaakt en we zijn in de eerste les in discussie gegaan over e
 * een app om concerten te zoeken 
 * een app voor je huisdieren zodat andere mensen jou dieren kan uitlaten 
 * en nog een aantal andere ideeën die niet concreet waren. 
+
+
 Onze afweging om voor de concerten app te kiezen kwam uit het idee dat wij daar makkelijker een API konden vinden. We hebben toen gekeken naar een API en kwamen snel uit op de API van Ticketmaster omdat deze heel compleet was en ook nog gratis. Deze API bevat: 
 * Nieuwe concerten * datum van het concert 
 * artiest 
