@@ -15,13 +15,33 @@ Ik heb hierna de rol gekregen om de REPO aan te maken en iedereen toe te voegen.
 Ik ben begonnen met een soort moodboard maken met allemaal fotos, fonts en vormen die aansluiten bij concerten om de app ook dit zelfde gevoel te gaan geven. Dit heeft Lynn toen ook gedaan en daarvan uit hebben we gekeken naar welke kleuren goed bij elkaar paste. Dit waren blauw paarse kleuren en we hebben hier dan ook wit gekozen als kleur die hier boven op valt zodat de app goed leesbaar is. Voor de rest hebben wij gekozen voor ronde vormen. we hebben gekozen voor afgeronde vormen omdat harde puntige vormen vaak heel serieus zijn en wij wouden een iets meer informeel omdat concerten niet heel serieus zijn maar juist leuk.
  
 # week 2
+In week twee heb ik mij bezig gehouden met het opzetten van de basis van de volledige site. Hierbij heb ik vanuit de requirement list en wireframes een lijst gemaakt met alle pagina's die wij nodig hadden binnen de site. Deze pagina's heb ik daarna allemaal gemaakt als ejs pagina's. Ik heb voor al deze pagina's de head geschreven met daar al vast de styles.css gekoppeld met de standart styling die voor alle pagina's geldt. Verder heb ik een partial footer en header op elke pagina gezet. Als laatst heb ik met een app.get alle pagina's in de server.js gezet zodat ze allemaal gerenderd zouden worden. Dit heb ik toen gepusht zodat het hele team kon werken in de gemaakte pagina's en hier geen verwarring zou ontstaan of verschillende manieren van code schrijven. Dit zorgde voor structuur.
 
+Ik ben deze week zelf verder gegaan met de API. Ik wou weten wat ik allemaal kon doen met onze API dus ik heb in de overzichtspagina alle mogelijke informatie geplaatst en gekeken wat ik hier mee zou kunnen doen.
+
+## Feedback sessie 1
+Ik had zelf de volledige code met mijn apikey in de code staan die op github stond maar ik kreeg hier feedback op dat het verstandig was om mijn apikey in de env. te plaatsen omdat anders andere mensen mijn persoonlijke key zouden kunnen gebruiken om bij de api data te komen.
 
 # week 3
+
+## Feedback sessie 2
+In de tweede feedback sessie was mijn vraag hoe ik het beste mijn css animatie mooier kon maken. het ging hier dan over dat de bovenste concert card steeds onder de eerst volgende zat en dat zag er niet mooi uit. Nu wist ik dat ik dit met een Z-index moest doen maar of ik dit met css kon doen of toch gewoon javascript was mijn vraag en hierop kreeg ik het antwoord dat javascript de beste manier zou zijn.
+
+ik heb daarvoor deze code geschreven: 
+
+const concertCard = document.querySelectorAll('article li');
+concertCard.forEach((li, index) => {
+  const zIndex = concertCard.length - index; 
+  li.style.zIndex = zIndex;
+});
+
+Hier zorg ik ervoor dat het bovenste item altijd de hoogste z-index heeft. dit doe ik door de concertCard.lenght te pakken dit is alle li items bij elkaar opgeteld en dan doe ik - index zodat de eerste - 0 krijgt de tweede -1 dan -2 enzovoort.
 
 # week 4
 
 # week 5
+
+## Feedback sessie 3
 
 # week 6
 
