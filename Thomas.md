@@ -23,6 +23,12 @@ Ik ben deze week zelf verder gegaan met de API. Ik wou weten wat ik allemaal kon
 Ik had zelf de volledige code met mijn apikey in de code staan die op github stond maar ik kreeg hier feedback op dat het verstandig was om mijn apikey in de env. te plaatsen omdat anders andere mensen mijn persoonlijke key zouden kunnen gebruiken om bij de api data te komen.
 
 # week 3
+In de start van week 3 heb ik aan de styles.css de custom properties, fonts en algemene styling toegevoegd zodat alle pagina's nu aan dezelfde basis styling voldoen. verder hadden we aan het begin van de week besproken dat we een animatie wouden bij de concert cards. 
+
+Deze heb ik toen gemaakt in een codepen. Hierbij heb ik alleen css gebruikt en geen javascript:https://codepen.io/ThomasPlas/pen/RNNzPaK
+Ik wou graag dat de eerst volgende card steeds van de andere kant het scherm in zou komen. Hiervoor heb in odd en even child's gebruikt. Voor de animatie heb ik de animation timeline view gebruikt zodat het zich afspeelt in het zichtbare scherm en deze heb ik een start en eind afstand hierbinnen gegeven dat de animatie ook niet meteen start als het in beeld komt maar als hij onder in het scherm binnenkomt zodat dit de gebruiker niet te veel van de andere content afleid.
+
+In de les hebben ik samen met Eyso gekeken naar de styling van de concert cards die hij had gemaakt en deze hebben we samengevoegd met de animatie die ik had gemaakt. Ook hadden we hier de informatie van de API weer naar voren gehaald om deze zichtbaar te maken binnen de concert card. we hadden besloten om niet alle informatie te tonen omdat er dan geen reden zou zijn om een detail pagina te hebben en omdat er dan heel veel informatie op een klein stuk geplaatst zou moeten worden. De informatie die we hadden gekozen was het genre, de titel, de datum en een foto omdat wij vonden dat dit een algemeen beeld gaf van het concert.
 
 ## Feedback sessie 2
 In de tweede feedback sessie was mijn vraag hoe ik het beste mijn css animatie mooier kon maken. het ging hier dan over dat de bovenste concert card steeds onder de eerst volgende zat en dat zag er niet mooi uit. Nu wist ik dat ik dit met een Z-index moest doen maar of ik dit met css kon doen of toch gewoon javascript was mijn vraag en hierop kreeg ik het antwoord dat javascript de beste manier zou zijn.
