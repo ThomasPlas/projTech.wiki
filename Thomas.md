@@ -44,8 +44,10 @@ concertCard.forEach((li, index) => {
 Hier zorg ik ervoor dat het bovenste item altijd de hoogste z-index heeft. dit doe ik door de concertCard.lenght te pakken dit is alle li items bij elkaar opgeteld en dan doe ik - index zodat de eerste - 0 krijgt de tweede -1 dan -2 enzovoort.
 
 # week 4
+Ik heb in week 3 de genres toegevoegd aan de overview pagina maar via de link die ik nu heb gebruikt om ook de concerten in te laden krijg ik alleen de genres van de concerten die dus binnen zichtbaar zijn maar we willen juist via de genres kunnen filteren naar de concerten die we niet kunnen zien. Dus ik heb met een nieuwe link geregeld dat alle genres worden ingeladen. nu is er 1 ding binnen elk genre zijn nog meer genres. bijvoorbeeld binnen alternative zitten alternative r&b en alternative pop. We hebben er voor gekozen dit niet mee te nemen omdat dan het scherm niet meer overzichtelijk zijn met te veel genres.
 
 # week 5
+Ik ben deze week bezig met het werkend maken van de filters.
 
 ## Feedback sessie 3
 
