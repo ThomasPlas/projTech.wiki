@@ -66,6 +66,7 @@ We hadden de cards al gestyled dus met deze code zorg ik er voor dat de a dezelf
   color: inherit;
 }
 Als laatst heb ik een route gemaakt in de server om naar de specifieke detail pagina te komen maar dit ging vrij lastig omdat ik foutmeldingen kreeg waar ik niet mee wist wat ik moest doen. Hij gaf aan dat hij geen informatie kon inladen die bij het klikken van het event nog wel zichtbaar waren. Ik kwam er uiteindelijk achter dat het .json in mijn link achter de id moest komen dus dit heb ik aangepast en dit is dan de code:
+
 app.get('/detail/:id', async (req, res) => {
     const eventId = req.params.id;
     const url = `${process.env.API_URL_DETAIL}/${eventId}.json?apikey=${process.env.API_KEY}`;
