@@ -49,7 +49,7 @@ Ik heb in week 3 de genres toegevoegd aan de overview pagina maar via de link di
 # week 7
 Ik ben deze week bezig met het werkend maken van de filters.
 
-
+ik heb op woensdag mij samen met Jurjen bezig gehouden met het maken van het registratie formulier. we wouden hier ook een slider toevoegen voor met welke leeftijd je wou matchen maar ik wist niet hoe je een dubbele slider kon maken omdat hier ook geen vast html tag voor is alleen voor een enkele. dus ik had deze code vanuit een codepen gebruikt: https://codepen.io/alexpg96/pen/xxrBgbP 
 
 
 ## Feedback sessie 3
