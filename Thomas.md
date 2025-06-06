@@ -1,4 +1,4 @@
-# week 1
+# week 3
 Er waren groepjes gemaakt en we zijn in de eerste les in discussie gegaan over een het idee wat we graag uit wouden werken. Daarbij kwamen wij uit op: 
 * een app om concerten te zoeken 
 * een app voor je huisdieren zodat andere mensen jou dieren kan uitlaten 
@@ -14,7 +14,7 @@ Onze afweging om voor de concerten app te kiezen kwam uit het idee dat wij daar 
 Ik heb hierna de rol gekregen om de REPO aan te maken en iedereen toe te voegen. We hebben voor de eerste week een verdeling gemaakt van het maken van een stylesheet en wireframes. Ik zou samen met Lynn een style sheet maken en Jurrien, Eyso en Tess gingen aan de wireframes. Hier in onze figma pagina staan onze uitwerkingen: https://www.figma.com/design/5gI4uNLuEbqr03MOTXNXnr/Project-tech?node-id=0-1&p=f&t=1cFFreCNhqwlPssH-0
 Ik ben begonnen met een soort moodboard maken met allemaal fotos, fonts en vormen die aansluiten bij concerten om de app ook dit zelfde gevoel te gaan geven. Dit heeft Lynn toen ook gedaan en daarvan uit hebben we gekeken naar welke kleuren goed bij elkaar paste. Dit waren blauw paarse kleuren en we hebben hier dan ook wit gekozen als kleur die hier boven op valt zodat de app goed leesbaar is. Voor de rest hebben wij gekozen voor ronde vormen. we hebben gekozen voor afgeronde vormen omdat harde puntige vormen vaak heel serieus zijn en wij wouden een iets meer informeel omdat concerten niet heel serieus zijn maar juist leuk.
  
-# week 2
+# week 4
 In week twee heb ik mij bezig gehouden met het opzetten van de basis van de volledige site. Hierbij heb ik vanuit de requirement list en wireframes een lijst gemaakt met alle pagina's die wij nodig hadden binnen de site. Deze pagina's heb ik daarna allemaal gemaakt als ejs pagina's. Ik heb voor al deze pagina's de head geschreven met daar al vast de styles.css gekoppeld met de standart styling die voor alle pagina's geldt. Verder heb ik een partial footer en header op elke pagina gezet. Als laatst heb ik met een app.get alle pagina's in de server.js gezet zodat ze allemaal gerenderd zouden worden. Dit heb ik toen gepusht zodat het hele team kon werken in de gemaakte pagina's en hier geen verwarring zou ontstaan of verschillende manieren van code schrijven. Dit zorgde voor structuur.
 
 Ik ben deze week zelf verder gegaan met de API. Ik wou weten wat ik allemaal kon doen met onze API dus ik heb in de overzichtspagina alle mogelijke informatie geplaatst en gekeken wat ik hier mee zou kunnen doen.
@@ -22,7 +22,7 @@ Ik ben deze week zelf verder gegaan met de API. Ik wou weten wat ik allemaal kon
 ## Feedback sessie 1
 Ik had zelf de volledige code met mijn apikey in de code staan die op github stond maar ik kreeg hier feedback op dat het verstandig was om mijn apikey in de env. te plaatsen omdat anders andere mensen mijn persoonlijke key zouden kunnen gebruiken om bij de api data te komen.
 
-# week 3
+# week 5
 In de start van week 3 heb ik aan de styles.css de custom properties, fonts en algemene styling toegevoegd zodat alle pagina's nu aan dezelfde basis styling voldoen. verder hadden we aan het begin van de week besproken dat we een animatie wouden bij de concert cards. 
 
 Deze heb ik toen gemaakt in een codepen. Hierbij heb ik alleen css gebruikt en geen javascript:https://codepen.io/ThomasPlas/pen/RNNzPaK
@@ -43,17 +43,53 @@ concertCard.forEach((li, index) => {
 
 Hier zorg ik ervoor dat het bovenste item altijd de hoogste z-index heeft. dit doe ik door de concertCard.lenght te pakken dit is alle li items bij elkaar opgeteld en dan doe ik - index zodat de eerste - 0 krijgt de tweede -1 dan -2 enzovoort.
 
-# week 4
+# week 6
 Ik heb in week 3 de genres toegevoegd aan de overview pagina maar via de link die ik nu heb gebruikt om ook de concerten in te laden krijg ik alleen de genres van de concerten die dus binnen zichtbaar zijn maar we willen juist via de genres kunnen filteren naar de concerten die we niet kunnen zien. Dus ik heb met een nieuwe link geregeld dat alle genres worden ingeladen. nu is er 1 ding binnen elk genre zijn nog meer genres. bijvoorbeeld binnen alternative zitten alternative r&b en alternative pop. We hebben er voor gekozen dit niet mee te nemen omdat dan het scherm niet meer overzichtelijk zijn met te veel genres.
 
-# week 5
+# week 7
 Ik ben deze week bezig met het werkend maken van de filters.
 
+
+
+
 ## Feedback sessie 3
+In de les moesten wij ons werk tot nu toe presenteren als feedback sessie en ik was degene voor mijn groepje die dit ging doen. De feedback die we kregen vanuit deze presentatie was dat er een paar keer tekst stond die slecht leesbaar was. en zelf kwam ik nog met de vraag over een tweede API toevoegen voor het matchen omdat we nu geen artiesten los konden oproepen met de API van ticketmaster en dit is wel iets waarop wij willen matchen. dit vond Danny een goed plan maar we moesten wel goed kijken welke we zouden nemen omdat ik zelf met last.fm kwam maar die schijnt niet goed ondersteund te zijn. Als laatst wou ik nog weten hoe ik specifiek de concerten die je aanklikt op de overzicht pagina zichtbaar kan maken op de detail pagina. Hier moest ik het id van het concert voor gebruiken maar die moest ik eerst nog wel even nakijken want ik had nog geen id aangeroepen met de API maar hij is er. 
 
-# week 6
+Op vrijdag heb ik het laatste deel van de feedbacksessie toegepast. Dus nu is de overview klikbaar en kom je op de detail.
+ik heb een a link in mijn list item geplaatst om hier dus naar toe te navigeren: <a class="card-link" href="/detail/<%= event.id %>"></a> hier roep ik dan de detail pagina aan en het specifieke id van dat concert.
+We hadden de cards al gestyled dus met deze code zorg ik er voor dat de a dezelfde grote is als het list item: 
+.card-link {
+  position: absolute;
+  inset: 0; 
+  z-index: 10;
+  text-decoration: none;
+  color: inherit;
+}
+Als laatst heb ik een route gemaakt in de server om naar de specifieke detail pagina te komen maar dit ging vrij lastig omdat ik foutmeldingen kreeg waar ik niet mee wist wat ik moest doen. Hij gaf aan dat hij geen informatie kon inladen die bij het klikken van het event nog wel zichtbaar waren. Ik kwam er uiteindelijk achter dat het .json in mijn link achter de id moest komen dus dit heb ik aangepast en dit is dan de code:
+app.get('/detail/:id', async (req, res) => {
+    const eventId = req.params.id;
+    const url = `${process.env.API_URL_DETAIL}/${eventId}.json?apikey=${process.env.API_KEY}`;
+  
+    try {
+      const response = await fetch(url);
+  
+      if (!response.ok) {
+        throw new Error(`API error: ${response.status} ${response.statusText}`);
+      }
+  
+      const event = await response.json();
+  
+      res.render('pages/detail', { event });
+    } catch (error) {
+      console.error("Fout bij ophalen event detail:", error);
+      res.render('pages/detail', { event: null, error: 'Event niet gevonden.' });
+    }
+  });
 
-# week 7
 
 # week 8
+
+# week 9
+
+# week 10
 presentatie
