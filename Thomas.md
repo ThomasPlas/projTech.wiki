@@ -89,6 +89,15 @@ app.get('/detail/:id', async (req, res) => {
 
 
 # week 8
+Maandag:
+
+Dinsdag:
+ik heb vandaag gewerkt aan de flow van pagina naar pagina zodat we de werking al kunnen testen en kunnen zien wat we daar missen;
+ik heb ook de registratie pagina afgemaakt met de verschillende voorwaardes voor het matchen: genre, leeftijd, geslacht, taalvoorkeur.
+
+Woensdag:
+vandaag zijn we begonnen aan het matchen. we krijgen twee match pagina's. 1 voor een specifiek concert en 1 voor iemand die gelijke intresses heeft. we geven bij de registratie pagina match voorkeuren mee die we bij beide pagina's gaan ophalen. maar bij de 1 zullen we de favoriete genres niet meenemen omdat je wil matchen voor een specifiek concert inplaats van voor een algemene buddy.
+
 
 # week 9
 
