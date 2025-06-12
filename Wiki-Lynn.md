@@ -63,10 +63,7 @@ Ik heb gekeken naar de instellingenpagina’s bij verschillende apps: Ticketmast
 
 
 ### Conclusie
-Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. AFMAKEN
-
-### Best practices
-Groepeer instellingen in verschillende categorieën. AFMAKEN
+Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. Dan komen instellingen over de content/mensen die je te zien krijgt binnen de app. Onderaan kun je uitloggen en staan de support instellingen zoals terms of service en community guidelines.
 
 
 # Week 6
