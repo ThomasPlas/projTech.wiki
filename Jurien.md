@@ -1,8 +1,21 @@
 ## Week 3
 
+In deze week zijn de groepjes gemaakt.
+Begonnen met wat ideeën;
+* Huissdieren uitlaat service
+* Een app om iemand te vinden om mee naar een concert te gaan
+
+Begonnen met GitHub aan te maken en op iedereen zijn computer te krijgen
+[Figma](https://www.figma.com/design/5gI4uNLuEbqr03MOTXNXnr/Project-tech?node-id=0-1&p=f&t=1cFFreCNhqwlPssH-0) bestand aangemaakt en begonnen met de wireframes
+
+
 ## Week 4
 
+
+
 ### Feedback sessie 1
+
+
 
 ## Week 5
 
