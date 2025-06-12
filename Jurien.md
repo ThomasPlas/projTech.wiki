@@ -11,11 +11,11 @@ Begonnen met GitHub aan te maken en op iedereen zijn computer te krijgen
 
 ## Week 4
 
-
+Een database aan gemaakt en in het project een connectie gemaakt.
 
 ### Feedback sessie 1
 
-
+Tijdens de feedback sessie heb ik laten zien welke data we willen gaan opslaan voor de gebruikers. Daarnaast heeft Thomas de API gekoppeld waar we de concert data vandaan gaan halen. Tijdens de sessie heb ik gevraagd welke data we wel en niet op moeten gaan slaan. 
 
 ## Week 5
 
