@@ -15,7 +15,7 @@ Een database aan gemaakt en in het project een connectie gemaakt.
 
 ### Feedback sessie 1
 
-Tijdens de feedback sessie heb ik laten zien welke data we willen gaan opslaan voor de gebruikers. Daarnaast heeft Thomas de API gekoppeld waar we de concert data vandaan gaan halen. Tijdens de sessie heb ik gevraagd welke data we wel en niet op moeten gaan slaan. 
+Tijdens de feedback sessie heb ik laten zien welke data we willen gaan opslaan voor de gebruikers. Daarnaast heeft Thomas de API gekoppeld waar we de concert data vandaan gaan halen. Tijdens de sessie heb ik gevraagd welke data we wel en niet op moeten gaan slaan. Tijdens het overleg zijn we er uit gekomen dat we de data van de app niet zelf gaan opslaan omdat dit heel veel is. Wanneer we een concert opslaan slaan we alleen de id hiervan op in onze eigen database. Daarnaast slaan we uiteraard gewoon alle data van de gebruikers zelf op in onze database.
 
 ## Week 5
 
