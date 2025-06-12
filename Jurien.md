@@ -19,6 +19,8 @@ Tijdens de feedback sessie heb ik laten zien welke data we willen gaan opslaan v
 
 ## Week 5
 
+
+
 ### Feedback sessie 2
 
 ## Week 6
