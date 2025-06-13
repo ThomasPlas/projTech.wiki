@@ -30,8 +30,11 @@ Tijdens de feedback sessie heb ik laten zien welke data we willen gaan opslaan v
 ## Week 7
 
 ### Feedback sessie 4
+Deze feedback sessie heb ik niet bij kunnen wonen ivm een huisarts afspraak. De woensdag er voor heb ik wel mijn werk en vragen met Thomas besproken. Hij heeft uiteindelijk op donderdag een presentatie gegeven en daar feedback op gehad. Een van de dingen die ik later heb opgepakt is het toevoegen en gebruiken van Linters.
 
 ## Week 8
+
+Deze week heb ik samen met Thomas het voor elkaar gekregen om de matching pagina technisch voor elkaar te krijgen. Wanneer je een account aanmaakt kan je je match voorkeuren invullen. Deze gegevens gebruiken we nu om de personen naar voren te halen. Daarnaast filteren we nu je eigen account uit de lijst.
 
 ## Week 9
 
