@@ -100,6 +100,12 @@ vandaag zijn we begonnen aan het matchen. we krijgen twee match pagina's. 1 voor
 
 
 # week 9
+Idee voor maandag wat ik ga proberen uit te werken voor de matching pagina. Ik heb al een functie waarbij je mensen te zien krijgt, en er zijn nu twee knoppen: een toevoegen-knop en een verwijderen-knop. Wat ik wil is dat bij beide knoppen het concert uit de lijst wordt gehaald, en dat het concert-ID wordt opgeslagen in één van drie lijsten in de database:
+* een lijst met geen match (als je iemand afwijst),
+* een lijst met wachten op match (als jij iemand toevoegt maar diegene jou nog niet),
+* en een lijst met match (als het wederzijds is).
+
+Dus stel: ik voeg iemand toe, dan checkt het systeem eerst of die ander mij ook al had toegevoegd. Als dat zo is, dan is het een match en gaat het concert-ID bij ons allebei naar de match-lijst. Als dat nog niet zo is, dan wordt het concert-ID bij mij opgeslagen in ‘wachten op match’. Als ik iemand afwijs, komt dat concert-ID dus gewoon in de 'geen match'-lijst en zie ik die persoon niet meer terug.
 
 # week 10
 presentatie
