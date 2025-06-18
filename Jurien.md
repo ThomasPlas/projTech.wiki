@@ -29,6 +29,7 @@ Begonnen aan de pagina account maken. Het versturen van data naar de database en
 ### Feedback sessie 3
 
 ## Week 7
+Begin van de week ben ik samen met Thomas bezig geweest met het registratie formulier. Deze had ik deels al gemaakt om te testen of we data in de database kregen en om foto's te kunnen uploaden. Nu was het tijd om dit uit te breiden met alle info die we nodig hebben voor de accounts. Thomas heeft voor de filters al alle genres opgehaald. Dit hebben we nu ook gebruikt om als keuze mee te geven tijdens het maken van je account. Daarnaast is er ook een leeftijd slider toegevoegd waarmee je de minimale en maximale leeftijd van je matches kan doorgeven. Omdat dit een best lang formulier is geworden hebben we alles gegroepeerd en in fieldsets gezet. Hierdoor kunnen we later met CSS een multi step formulier van maken. Dit is voor de gebruiker veel overzichtelijker om dit in te vullen.
 
 ### Feedback sessie 4
 Deze feedback sessie heb ik niet bij kunnen wonen ivm een huisarts afspraak. De woensdag er voor heb ik wel mijn werk en vragen met Thomas besproken. Hij heeft uiteindelijk op donderdag een presentatie gegeven en daar feedback op gehad. Een van de dingen die ik later heb opgepakt is het toevoegen en gebruiken van Linters.
