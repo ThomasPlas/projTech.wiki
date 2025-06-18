@@ -36,6 +36,12 @@ Deze feedback sessie heb ik niet bij kunnen wonen ivm een huisarts afspraak. De 
 
 Deze week heb ik samen met Thomas het voor elkaar gekregen om de matching pagina technisch voor elkaar te krijgen. Wanneer je een account aanmaakt kan je je match voorkeuren invullen. Deze gegevens gebruiken we nu om de personen naar voren te halen. Daarnaast filteren we nu je eigen account uit de lijst.
 
+### Feedback sessie 5
+Gast account, hoe gaan we dit in de database doen
+Matching opslaan en laten zien in je account
+Uit eindelijk tot de conclusie gekomen dat een database Collection hier het beste voor is. Deze Collection is dan gekoppeld aan de gebruiker. Dit is iets waar we later naar gaan kijken. Voor nu hebben we binnen de collection van de gebruiker zelf dat we opslaan wie deze gebruiker wel of niet heeft toegevoegd.
+
 ## Week 9
+Het begin van de week heb ik de login pagina uitgebreid. Er is nu een optie om je wachtwoord te zien. Daarnaast heb ik de opties toegevoegd om te kunnen registreren en om verder te gaan als gast.
 
 ## Week 10
