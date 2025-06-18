@@ -19,6 +19,35 @@ Feedback 05/06
 ## detail
 
 ## matching/concertMatching
+De matching pagina is in twee delen opgedeelt een post en een get route waarbij we in de get route mensen ophalen waarmee je kan matchen en in de post routes naar de database sturen of je wel of niet wil matchen. 
+
+In de get route wil je alleen gebruikers tonen die binnen je eerder aangegeven voorkeuren valt. Dus we filteren op min/max leeftijd, genres, het gender waar je mee wil matchen en je voorkeur voor een gesproken taal. Als we alleen dit hadden gedaan had je dus ook mensen gekregen die misschien wel binnen jou voorkeuren valt maar val je ook binnen die van hun is dan de vraag. Hiervoor hebben we ook code toegevoegd om te kijken of naast binnen je eigen voorkeuren jij ook binnen die van hun valt.
+
+bij het matchen van gebruikers wouden wij eerst code gebruiken als groter dan >=, gelijk aan === etc. maar dit lukte niet. dit hebben wij aan chat gevraagd waarom niet en toen gaf hij ons aan dat mongodb eigen operatoren heeft zoals [$gte] wat eigenlijk hetzelfde is als >=. dus dit hebben wij verder gebruikt voor de matching van database gegevens. (https://www.mongodb.com/docs/manual/reference/operator/query/gte/#-gte)
+
+bij het matchen vallen de mensen in matches in 1 van 3 groepen: match, pendingMatch en noMatch. Dit doen we om er voor te zorgen dat je allen wederzijdse matches krijgt. We voegen de noMatch toe zodat je ook de mensen die je op afwijzen heb geswiped niet meer kan zien.
+
+Dat doen we met de volgende code:
+
+    const excludedIds = [
+      ...(currentUser.pendingMatch || []),
+      ...(currentUser.noMatch || []),
+      ...(currentUser.match || [])
+    ];
+de spread (...) zorgt er voor dat de items zichtbaar worden als een array achter elkaar neergezet en niet los omdat ze uit apparte arrays komen. daarna checkt hij of je met deze persoon al een keer heb gematched en als laatst maakt hij een lege array op het moment dat er geen informatie is om een fout tegen te gaan.
+
+De concert matching pagina is ietsjes anders. Bij het ophalen van de matches hebben wij de genres er uit gehaald want als ik naar een rock concert wil voor 1 keer en deze niet in mijn genres heb staan zal de kans op een match zeer klein zijn. Bij het matchen wordt ook het concert meegegeven als je met iemand matched. 
+
+Later bij het maken van de concertmatching pagina kregen we een fout in het matchen dit kwam omdat er nu een id werd meegegeven naast de gematchte persoon en dit werd dan in een object gezet. Om dit op te lossen hebben we deze code toegevoegd:
+
+const excludedIdStrings = excludedIds.map(item => {
+      if (typeof item === 'object' && item !== null && item._id) {
+        return item._id.toString();
+      }
+      return item.toString();
+    });
+
+dit zorgt er nu voor dat objecten met een id van de gebruiker en concert ook worden omgezet naar een string.
 
 ## account/profile
 
