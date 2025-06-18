@@ -10,3 +10,19 @@ Feedback 05/06
 * Linters gebruiken
 
 # In de Team Wiki leggen we elke functie/pagina uit:
+## index/login
+
+## registration
+
+## overview
+
+## detail
+
+## matching/concertMatching
+
+## account/profile
+
+## profile settings
+
+
+
