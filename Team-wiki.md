@@ -32,13 +32,44 @@ Onze afwegingen voor de informatie die wij binnenhalen:
 * * taal 
 * * gender 
 
+
+
 Jurien:
 Password hashing
 Afbeelding via multer
 
+
 Thomas
-Preferences structuur
-Genres ophalen via API
+ik heb labels gemaakt met een input waarin een name staat van het onderdeel waar het over gaat en een value per input zodat ik dit kan opsturen naar de database. dus als de name taal is en de gekozen value is Nederlands word aan de database bij de preferences taal: Nederlands opgeslagen. 
+
+Dit heb ik opgezet voor de voorkeuren: leeftijd, geslacht en genre. maar bij genre was het wat lastiger omdat ik die ophaal uit de api dus dat heb ik zo neergezet in de ejs om er voor te zorgen dat de value ook het genre is wat je dan kiest:
+
+            <fieldset class="genres">
+                <legend>Genres</legend>
+                <ul>
+                  <% genres.forEach(function(genre) { %>
+                    <li>
+                        <label for="<%= genre %>">
+                          <input type="checkbox" name="genres[]" value="<%= genre %>" id="<%= genre %>">
+                          <%= genre %>
+                        </label>
+                    </li>
+                  <% }); %>
+                </ul>
+              </fieldset>
+
+Ik heb ze daarnaast ook nog in checkboxes gezet zodat het mogelijk is om meerdere genres te kiezen. Deze genres haal ik in de app.get op en hierbij haal ik alleen de genres op die onder muziek vallen omdat ticketmaster ook kaarten verkoopt voor sportwedstijden bijvoorbeeld en dan zou een genre ook een sport kunnen zijn:
+
+      classifications.forEach(classification => {
+        const segment = classification.segment;
+        if (segment?.name === "Music" && segment._embedded?.genres) {
+          segment._embedded.genres.forEach(genre => {
+            if (genre.name) {
+              genresSet.add(genre.name);
+            }
+          });
+        }
+      });
 
 Tess 
 styling
