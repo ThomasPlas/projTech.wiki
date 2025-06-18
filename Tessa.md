@@ -14,6 +14,7 @@ Ik vond die best makkelijk om weer opnieuw te doen dus dat was fijn. Nadat dit w
 <img width="302" alt="image" src="https://github.com/user-attachments/assets/b109de51-d742-469e-bc22-f53b29b3155b" />
 
 Bij de tweede les van deze week kon ik helaas niet bij zijn ivm persoonlijke omstandigheden. Dus heb ik thuis gekeken naar wat er allemaal op DLO staat. Ik heb gekeken naar de terminal en hoe ik deze gereed kan maken. Ik heb op mijn stage al het een en ander geleerd hierover dus de omgeving was al een beetje bekend. Dit is allemaal vlot verlopen en alles is gereed. Ik heb Node en NPM geïnstalleerd en dit is ook allemaal gelukt:
+
 <img width="294" alt="image" src="https://github.com/user-attachments/assets/88dd5a06-eb49-4873-89bb-ecefb93b9769" />
 
 Ik heb ook de Express opdracht uitgevoerd. Ik heb dus een nieuw node project aangemaakt en express hiervoor geïnstalleerd. Ik heb de code in mijn server.js geplakt en toen in mijn terminal de server gestart. Toen heb ik het in de browser gecheckt en alles werkte! 
