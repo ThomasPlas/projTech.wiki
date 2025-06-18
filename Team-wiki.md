@@ -58,6 +58,7 @@ const hasMatchedMe = (targetUser.pendingMatch || []).some(match => {
       }
       return match === currentUserId; 
     }
+
 hierbij checken wij of de andere gebruiker mijn id heeft staan bij pendingMatch en als dit zo is wordt deze persoon bij mij als match opgeslagen en bij de ander doet hij dan hetzelfde.
 
 Om er dan voor te zorgen dat je niet een persoon als match en pendingMatch heb tegelijkertijd hebben halen wij de pendingMatch weg zodra er een match is:
