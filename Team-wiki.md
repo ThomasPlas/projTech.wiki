@@ -49,6 +49,35 @@ const excludedIdStrings = excludedIds.map(item => {
 
 dit zorgt er nu voor dat objecten met een id van de gebruiker en concert ook worden omgezet naar een string.
 
+In de post route staat nu deze code om te kijken of er een match is:
+
+const hasMatchedMe = (targetUser.pendingMatch || []).some(match => {
+      if (typeof match === 'object' && match._id) {
+        return match._id.toString() === currentUserId &&
+               (!eventId || match.eventId === eventId);
+      }
+      return match === currentUserId; 
+    }
+hierbij checken wij of de andere gebruiker mijn id heeft staan bij pendingMatch en als dit zo is wordt deze persoon bij mij als match opgeslagen en bij de ander doet hij dan hetzelfde.
+
+Om er dan voor te zorgen dat je niet een persoon als match en pendingMatch heb tegelijkertijd hebben halen wij de pendingMatch weg zodra er een match is:
+
+if (hasMatchedMe) {
+      // Wederzijdse match!
+      await dbUsers.updateOne(
+        { _id: new ObjectId(currentUserId) },
+        {
+          $addToSet: {
+            matched: { _id: new ObjectId(targetUserId), ...(eventId && { eventId }) }
+          },
+          $pull: {
+            pendingMatch: { _id: new ObjectId(targetUserId), ...(eventId && { eventId }) }
+          }
+        }
+      );
+
+
+
 ## account/profile
 
 ## profile settings
