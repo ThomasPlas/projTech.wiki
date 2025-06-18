@@ -13,6 +13,24 @@ Feedback 05/06
 ## index/login
 
 ## registration
+we hadden eerst de registratie en login pagina op 1 staan meer omdat we dan makkelijk konden checken of de functies werkte. Later hebben we de registratie onderdelen naar de registration pagina gezet en hierbij hebben wij meer filters toegevoegd.
+
+We willen de registratie veel informatie ophalen van de gebruiker maar het moet niet te lang worden qua vragen want we willen niet dat de gebruiker geen account aanmaakt omdat het te veel stappen heeft.
+Onze afwegingen voor de informatie die wij binnenhalen: 
+* * we hebben er voor gekozen om geen geboorte datum op te vragen omdat dat niet perse nodig is om te matchen en leeftijd vinden wij genoeg
+* * we vragen wel om een proefielfoto want anders weet je niet met wie je matcht 
+* * we vragen om je email om in te loggen. we gebruiken geen gebruikersnaam omdat je toch match op je eigen naam en dan kunnen we met email de gebruikers uit elkaar houden
+* * qua matching halen we ook niet te veel filters binnen want dit zou beteken dat je het zo specifiek kan maken dat je misschien niemand vindt
+* * we hebben dus gekozen voor leeftijd, favoriete genres, taal en gender 
+
+Jurjen:
+Password hashing
+Afbeelding via multer
+
+Thomas
+Preferences structuur
+Genres ophalen via API
+
 
 ## overview
 
