@@ -62,9 +62,9 @@ In week 5 heb ik de footer afgemaakt. Ik heb ervoor gezorgd dat de icoontjes dus
 <img width="227" alt="image" src="https://github.com/user-attachments/assets/9c129d13-a398-4aae-b58e-3fa44cdc6d12" />
 
 In deze week heb ik ook nog veel gezocht naar fonts voor op alle pagina’s. Ik had al eerder een beetje gezocht maar ik kon niks leuks vinden. Toen ben ik veel gaan kijken naar de stijl van onze pagina’s en het idee van onze app. Ik heb een aantal verschillende fonts geprobeerd:
-- Rubik moonrocks: deze vond ik lastig leesbaar en niet goed erbij passen.
-- Monoton: deze vond ik ook erg slecht leesbaar en iets te grote letters.
-- Bungee: deze sprak me wel aan maar ik vond hem er toch net niet bijpassen.
+* Rubik moonrocks: deze vond ik lastig leesbaar en niet goed erbij passen.
+* Monoton: deze vond ik ook erg slecht leesbaar en iets te grote letters.
+* Bungee: deze sprak me wel aan maar ik vond hem er toch net niet bijpassen.
 
 Toen probeerde ik ‘Staatliches’ en deze vond ik heel mooi op onze pagina’s en was goed leesbaar. Voor de bodytekst had ik Poppins geprobeerd omdat ik daar al bekend mee was en deze was goed leesbaar. Ik heb het toen aan mijn groepje laten zien en iedereen was er eigenlijk heel enthousiast over!
 
@@ -87,8 +87,8 @@ In week 8 heb ik de aparte registratie pagina aangemaakt. Ik moest wat dingen no
  
 ## Feedbacksessie 4
 Tijdens deze feedbacksessie heb ik veel feedback gevraagd op de registratiepagina.
-1.        Verschillend font voor subtitels? Nee het was duidelijk dat je dan aangeeft waar de gebruiker is en wat die gaat invullen. En het is ook consistent.
-2.        Kleur tekst knoppen duidelijk leesbaar? Met een contrast checker even checken. Kijken naar consistentie voor de submit knop en en andere knoppen qua tekst en kleur.
-3.        Scheiding maken tussen matchingvoorkeuren en form? Nee want als je iets invult scrolt die autmatisch verder.
-4.        Choose file knop bij profielfoto andere kleur geven? Is wel opzicht te doen maar geen prioriteit. Naar de CSS mogelijkheden kijken.
+1. Verschillend font voor subtitels? Nee het was duidelijk dat je dan aangeeft waar de gebruiker is en wat die gaat invullen. En het is ook consistent.
+2. Kleur tekst knoppen duidelijk leesbaar? Met een contrast checker even checken. Kijken naar consistentie voor de submit knop en en andere knoppen qua tekst en kleur.
+3. Scheiding maken tussen matchingvoorkeuren en form? Nee want als je iets invult scrolt die autmatisch verder.
+4. Choose file knop bij profielfoto andere kleur geven? Is wel opzicht te doen maar geen prioriteit. Naar de CSS mogelijkheden kijken.
 
