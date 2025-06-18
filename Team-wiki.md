@@ -77,6 +77,8 @@ if (hasMatchedMe) {
         }
       );
 
+hierna doe ik dan ook hetzelfde bij de targetUserId wat ikhier doe bij currentUserId
+
 
 
 ## account/profile
