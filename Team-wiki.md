@@ -32,7 +32,7 @@ Onze afwegingen voor de informatie die wij binnenhalen:
 * * taal 
 * * gender 
 
-Jurjen:
+Jurien:
 Password hashing
 Afbeelding via multer
 
