@@ -19,6 +19,7 @@ Tijdens de feedback sessie heb ik laten zien welke data we willen gaan opslaan v
 
 ## Week 5
 
+Begonnen aan de pagina account maken. Het versturen van data naar de database en uiteindelijk in de les samen met Berry Mulder werkend gekregen. Doormiddel van Mulder heb ik nu werkend gekregen dat wanneer je een foto upload deze op de server wordt opgeslagen en de url hiervan in de database. Bestanden als foto's wil je niet opslaan in de database zelf, het is hier niet voor gemaakt en erg zwaar. Een linkje daarin tegen is uitermate geschikt voor de database. De server zelf is dan weer juist gemaakt om bestanden op te slaan. Ik heb hier een mapje uploads gemaakt waar alle bestanden worden opgeslagen. Multer verandert ook de naam van het bestand naar een unieke code. Dit zorgt er voor dat je nooit problemen krijg wanneer mensen bestanden uploaden met de zelfde naam. Een probleem wat we hadden is dat je graag de originele extention wilt houden zodat het bestand goed werkt. Wanneer je een jpg upload wil je dat dat op de server ook een jpg blijft. Dit is uiteindelijk ook gelukt met behulp van Multer. Naar mijn weten kan Multer allerlei soorten bestanden afhandelen. Omdat het om een profiel foto gaat zijn alleen foto bestanden geschikt. Dit is iets wat niet in Multer geregeld wordt maar in het formulier zelf. Hier heb ik een limiet op bestandstypes toegevoegd. In dit geval de meest bekende, jpg, jpeg, png ect.. 
 
 
 ### Feedback sessie 2
