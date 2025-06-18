@@ -11,6 +11,11 @@ Feedback 05/06
 
 # In de Team Wiki leggen we elke functie/pagina uit:
 ## index/login
+Jurien
+backend
+
+Tess
+styling
 
 ## registration
 we hadden eerst de registratie en login pagina op 1 staan meer omdat we dan makkelijk konden checken of de functies werkte. Later hebben we de registratie onderdelen naar de registration pagina gezet en hierbij hebben wij meer filters toegevoegd.
@@ -35,10 +40,20 @@ Thomas
 Preferences structuur
 Genres ophalen via API
 
+Tess 
+styling
 
 ## overview
+Thomas
+
+Thomas, Eyso
+styling
 
 ## detail
+Thomas
+
+Eyso styling
+
 
 ## matching/concertMatching
 De matching pagina is in twee delen opgedeelt een post en een get route waarbij we in de get route mensen ophalen waarmee je kan matchen en in de post routes naar de database sturen of je wel of niet wil matchen. 
@@ -101,11 +116,14 @@ if (hasMatchedMe) {
 
 hierna doe ik dan ook hetzelfde bij de targetUserId wat ikhier doe bij currentUserId
 
-
-
 ## account/profile
+Thomas
+Backend/database
+
+Tess
+styling
 
 ## profile settings
-
+Lynn
 
 
