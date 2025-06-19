@@ -15,11 +15,6 @@
 * De match moet gebaseerd zijn op gedeelde muziek- en profielvoorkeuren.
 * Gebruikers ontvangen notificaties bij een succesvolle match.
 
-## Groep Starten of Aansluiten
-* Gebruikers kunnen een groep starten voor een concert.
-* Gebruikers kunnen zich aansluiten bij een bestaande groep.
-* Groepen moeten een beschrijving en maximaal aantal leden hebben.
-
 ## Technische Vereisten
 * Integratie van Ticketmaster API voor concertdata.
 * Integratie van Spotify API voor muzieksmaak (optioneel).
