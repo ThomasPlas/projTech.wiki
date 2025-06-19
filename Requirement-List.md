@@ -24,8 +24,3 @@
 * Integratie van Ticketmaster API voor concertdata.
 * Integratie van Spotify API voor muzieksmaak (optioneel).
 * Gebruikers kunnen inloggen met accounts (e-mail/wachtwoord).
-
-## Chatten
-* Groepsleden kunnen elkaar berichten sturen via een eenvoudige chatfunctie.
-* Veilige chatfunctie met mogelijkheid om spam te melden + accounts blokkeren.
-
