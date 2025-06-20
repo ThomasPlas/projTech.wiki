@@ -86,8 +86,30 @@ styling
 
 ## detail
 Thomas
+in de detail pagina hebben we de informatie neergezet vanuit de api waarbij wij het idee hadden om zoveel mogelijk relevante informatie over dit concert te tonen. Dit waren
+* een foto van het concert
+* de titel van het concert
+* stad
+* datum
+* starttijd
+* link naar de tickets
+* het genre van het concert
 
-Eyso styling
+wat we niet meenemen:
+* de ticketmap van de sitplaatsen hadden we niet meegenomen want deze bevatte niet de info of plekken al waren uitverkocht
+* linkjes naar de verschillende social media van de artiesten
+* het land want alle concerten zijn uit nederland dus dit zou niet relevant zijn
+
+Eyso is hierna deze pagina gaan stylen
+voor de styling: Eyso styling
+
+Later hadden we vanuit de feedback van de feedbacksessie wat extra punten gekregen over de buttons aan de onderkant van de pagina: 
+de twee knoppen hadden niet echt iets met elkaar te makenmaar het leek nu op een toevoegen of afwijzen knop terwijl het een ik ga naar dit concert knop was en het checken of er nog tickets waren dus dit hebben we anders gedaan. 
+Ik heb nu twee knoppen aan elkaar vast gemaakt waarbij je kan aangeven dat je naar een concert gaat en als je dat doet dan word de tweede knop actief waarmee je opzoek kan gaan naar matches bij dit specifieke concert:
+<img width="305" alt="knop2" src="https://github.com/user-attachments/assets/44ccedd5-e1eb-433a-961c-d99e1fd624f5" />
+<img width="311" alt="knop" src="https://github.com/user-attachments/assets/915c118e-f775-47d6-9d8a-a91efb71ed4d" />
+
+en de link naar de tickets hebben we nu iets meer ruimte gegeven zodat die nu ook op zichzelf staat.
 
 
 ## matching/concertMatching
