@@ -108,9 +108,18 @@ de twee knoppen hadden niet echt iets met elkaar te makenmaar het leek nu op een
 Ik heb nu twee knoppen aan elkaar vast gemaakt waarbij je kan aangeven dat je naar een concert gaat en als je dat doet dan word de tweede knop actief waarmee je opzoek kan gaan naar matches bij dit specifieke concert:
 <img width="305" alt="knop2" src="https://github.com/user-attachments/assets/44ccedd5-e1eb-433a-961c-d99e1fd624f5" />
 <img width="311" alt="knop" src="https://github.com/user-attachments/assets/915c118e-f775-47d6-9d8a-a91efb71ed4d" />
+Als je een ander keer ook op deze pagina komt zie je meteen of je al heb aangegeven of je naar dit concert gaat door deze code:
+if (currentUser && Array.isArray(currentUser.goingEvents)) {
+    isGoing = currentUser.goingEvents.includes(eventId);
+  }
+}
 
-en de link naar de tickets hebben we nu iets meer ruimte gegeven zodat die nu ook op zichzelf staat.
+De link naar de tickets hebben we nu iets meer ruimte gegeven zodat die nu ook op zichzelf staat.
 
+We halen de pagina op met deze get:
+app.get('/detail/:id', async (req, res) => {
+const eventId = req.params.id;
+Dit zorgt ervoor dat het id ook word ingeladen in de url en het tweede stuk code maakt een const aan warmee we op de pagina de relevante informatie opgehaald kan worden vanuit de api met de id van het specifieke concert.
 
 ## matching/concertMatching
 De matching pagina is in twee delen opgedeelt een post en een get route waarbij we in de get route mensen ophalen waarmee je kan matchen en in de post routes naar de database sturen of je wel of niet wil matchen. 
