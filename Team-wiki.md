@@ -106,8 +106,10 @@ voor de styling: Eyso styling
 Later hadden we vanuit de feedback van de feedbacksessie wat extra punten gekregen over de buttons aan de onderkant van de pagina: 
 de twee knoppen hadden niet echt iets met elkaar te makenmaar het leek nu op een toevoegen of afwijzen knop terwijl het een ik ga naar dit concert knop was en het checken of er nog tickets waren dus dit hebben we anders gedaan. 
 Ik heb nu twee knoppen aan elkaar vast gemaakt waarbij je kan aangeven dat je naar een concert gaat en als je dat doet dan word de tweede knop actief waarmee je opzoek kan gaan naar matches bij dit specifieke concert:
-<img width="305" alt="knop2" src="https://github.com/user-attachments/assets/44ccedd5-e1eb-433a-961c-d99e1fd624f5" />
 <img width="311" alt="knop" src="https://github.com/user-attachments/assets/915c118e-f775-47d6-9d8a-a91efb71ed4d" />
+<img width="305" alt="knop2" src="https://github.com/user-attachments/assets/44ccedd5-e1eb-433a-961c-d99e1fd624f5" />
+
+
 Als je een ander keer ook op deze pagina komt zie je meteen of je al heb aangegeven of je naar dit concert gaat door deze code:
 if (currentUser && Array.isArray(currentUser.goingEvents)) {
     isGoing = currentUser.goingEvents.includes(eventId);
