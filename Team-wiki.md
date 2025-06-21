@@ -189,8 +189,42 @@ if (hasMatchedMe) {
 hierna doe ik dan ook hetzelfde bij de targetUserId wat ikhier doe bij currentUserId
 
 ## account/profile
-Thomas
-Backend/database
+Op de pagina kijken wij of je bent ingelogd omdat je anders geen profiel zou kunnen zien. daarvoor heb ik deze code gebruikt:
+if (!userId || !ObjectId.isValid(userId)) {
+  return res.redirect("/");
+}
+hierbij wordt je terug gestuurd naar de inlogpagina als je nog geen account heb
+
+Op de pagina van de gebruiker zijn account wouden wij een aantal dingen tonen:
+* je eigen informatie die je opgeeft bij het registreren dus je
+* * genres
+* * persoonsgegevens
+* * matchvoorkeuren
+* je matches
+* je favorieten
+* concerten waar je heen gaat
+
+we hadden ook de awaiting matches toe kunnen voegen maar als er dan eentje uitvalt voelt het alsof je bent afgewezen. En dit wouden we niet.
+
+De matches halen we op door te kijken of er matches zijn via de matched id's in je profiel. als je matches heb halen we van deze persooon zijn naam, achternaam en profielpagina op en dit zetten we in een array:
+const matchedIds = gebruiker.matched
+  .map(item => (item._id ? item._id.toString() : null))
+  .filter(id => id && ObjectId.isValid(id))
+  .map(id => new ObjectId(id));
+if (matchedIds.length > 0) {
+  matchedUsers = await db.collection('users')
+    .find({ _id: { $in: matchedIds } })
+    .project({ firstName: 1, lastName: 1, imagePath: 1 })
+    .toArray();
+}
+
+Daarnaast halen wij de de favoriete op door te kijken of de gebruiker favoriete in array een favoriet concert hebben opgeslagen in zijn account:
+Ik kijk of er een array is met daarin favorites en hiervanuit 
+if (Array.isArray(user.favorites) && user.favorites.length > 0) {
+}
+ik doe het zelfde bij het ophalen van de concerten waar je geen gaat.
+
+We gebruiken een kopie van deze code voor de profile pagina wat de pagina is van een van jou matches waar je meer info van hun kan vinden. we hebben hier wel de matches van deze gebruiker weg gehaald want wij vonden het niet netjes om de matches van iemand anders te laten zien dit kan als prive worden beschouwd door een gebruiker.
 
 Tess
 styling
