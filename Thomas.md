@@ -115,5 +115,10 @@ Idee voor maandag wat ik ga proberen uit te werken voor de matching pagina. Ik h
 
 Dus stel: ik voeg iemand toe, dan checkt het systeem eerst of die ander mij ook al had toegevoegd. Als dat zo is, dan is het een match en gaat het concert-ID bij ons allebei naar de match-lijst. Als dat nog niet zo is, dan wordt het concert-ID bij mij opgeslagen in ‘wachten op match’. Als ik iemand afwijs, komt dat concert-ID dus gewoon in de 'geen match'-lijst en zie ik die persoon niet meer terug.
 
+In de laatste les hebben wij de gekeken of hoever we van het eindproduct af zaten omdat we graag op vrijdag alles wilde inleveren. Ik heb zelf Tess en Eyso geholpen met hun delen die nog niet af waren in de site en ik ben bezig geweest met het netjes maken van de teamwiki. Richting het einde van de les gingen er meerdere dingen op de site stuk vanwege een merge met de dev en waren delen van oude code ineens weg. Dit was wel een beetje een gedoe maar dit was uiteindelijk opgelost omdat op een andere branch deze code gellukig nog wel stond.
+
+Voor vrijdag hadden wij een planning gemaakt om de laatste delen van de site te maken van 10:00 tot 14:00 en dan na 14:00 de puntjes op de i  zetten. ik ben erg blij dat dit onze planning was want als we dit maandag hadden gedaan hadden wij het niet gehaald want we waren tot 22:00 bezig inplaats van 14:00. We kwamen er achter dat er nog meer dingen niet klopte vanuit de merge van donderdag en niet iedereen was het eens met wat nog gedaan moest worden. 
+
+
 # week 10
-presentatie
+inleveren en presentatie
