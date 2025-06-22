@@ -130,6 +130,7 @@ Je kan nu de app volledig gebruiken van een account maken buiten het matchen om.
 Woensdag:
 vandaag zijn we begonnen aan het matchen. we krijgen twee match pagina's. 1 voor een specifiek concert en 1 voor iemand die gelijke intresses heeft. we geven bij de registratie pagina match voorkeuren mee die we bij beide pagina's gaan ophalen. maar bij de 1 zullen we de favoriete genres niet meenemen omdat je wil matchen voor een specifiek concert inplaats van voor een algemene buddy.
 Ik heb vooral de front end van de matching gedaan omdat ik nog wat vragen had over hoe ik het in de server aan moest pakken.
+
 <img width="313" alt="screen" src="https://github.com/user-attachments/assets/dcc2059b-f23c-47a7-ac2d-e18ebed1f6f3" />
 
 Vrijdag:
