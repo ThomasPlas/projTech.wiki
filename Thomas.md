@@ -98,6 +98,12 @@ ik heb ook de registratie pagina afgemaakt met de verschillende voorwaardes voor
 Woensdag:
 vandaag zijn we begonnen aan het matchen. we krijgen twee match pagina's. 1 voor een specifiek concert en 1 voor iemand die gelijke intresses heeft. we geven bij de registratie pagina match voorkeuren mee die we bij beide pagina's gaan ophalen. maar bij de 1 zullen we de favoriete genres niet meenemen omdat je wil matchen voor een specifiek concert inplaats van voor een algemene buddy.
 
+Vrijdag:
+In week 8 heb ik vooral feedback gevraagd over de indeling van de appen een aantal keuzes qua matching. De drie hoofdvragen waren:
+* Wat een goeie homepagina zou zijn. Ik vond zelf dat een inlogpagina niet goed functioneert als “home” pagina dus vanuit de feedback kwamen twee opties: de concerten pagina of een pagina met gecureerde concerten en misschien een aantal matches specifiek voor jou.
+* Mijn tweede vraag ging over het matchen en hoe wij dit specifiek konden aanpakken. Nu had ik dit ook al donderdag besproken met Berry dat we voor een: match, afgewezen en wachten op match status wouden aanmaken maar nu werd daar nog op aangevuld met een collection in mongo dus daar ga ik mij in inlezen
+* Als laatste had ik de vraag over twee buttons op de detail pagina omdat die voor mij niet even belangrijk waren maar nu wel zo leken. Hieruit kwam dat de ticketknop kleiner mocht zodat ze minder met elkaar te maken hadden en dat de aandacht vooral naar de knop gaat voor het matchen en aangeven of je naar het concert gaat.
+
 
 # week 9
 Idee voor maandag wat ik ga proberen uit te werken voor de matching pagina. Ik heb al een functie waarbij je mensen te zien krijgt, en er zijn nu twee knoppen: een toevoegen-knop en een verwijderen-knop. Wat ik wil is dat bij beide knoppen het concert uit de lijst wordt gehaald, en dat het concert-ID wordt opgeslagen in één van drie lijsten in de database:
