@@ -51,8 +51,37 @@ Ik heb in week 3 de genres toegevoegd aan de overview pagina maar via de link di
 # week 7
 Ik ben deze week bezig met het werkend maken van de filters.
 
-ik heb op woensdag mij samen met Jurjen bezig gehouden met het maken van het registratie formulier. we wouden hier ook een slider toevoegen voor met welke leeftijd je wou matchen maar ik wist niet hoe je een dubbele slider kon maken omdat hier ook geen vast html tag voor is alleen voor een enkele. dus ik had deze code vanuit een codepen gebruikt: https://codepen.io/alexpg96/pen/xxrBgbP 
+ik heb op woensdag mij samen met Jurjen bezig gehouden met het maken van het registratie formulier. we wouden hier ook een slider toevoegen voor met welke leeftijd je wou matchen maar ik wist niet hoe je een dubbele slider kon maken omdat hier ook geen vast html tag voor is alleen voor een enkele. dus ik had deze code vanuit een codepen gebruikt: https://codepen.io/alexpg96/pen/xxrBgbP.
 
+Ik heb daarnaast ook labels gemaakt met een input waarin een name staat van het onderdeel waar het over gaat. er staat een value per input zodat ik dit kan opsturen naar de database. dus als de name taal is en de gekozen value is Nederlands word aan de database bij de preferences taal: Nederlands opgeslagen.
+ 
+Dit heb ik opgezet voor de voorkeuren: leeftijd, geslacht en genre. Maar bij genre was het wat lastiger omdat ik die ophaal uit de api dus dat heb ik zo neergezet in de ejs om ervoor te zorgen dat de value ook het genre is wat je dan kiest:
+ 
+    	<fieldset class="genres">
+        	<legend>Genres</legend>
+        	<ul>
+          	<% genres.forEach(function(genre) { %>
+            	<li>
+                	<label for="<%= genre %>">
+                  	<input type="checkbox" name="genres[]" value="<%= genre %>" id="<%= genre %>">
+                  	<%= genre %>
+                	</label>
+            	</li>
+          	<% }); %>
+        	</ul>
+      	</fieldset>
+
+Ik heb ze daarnaast ook nog in checkboxes gezet zodat het mogelijk is om meerdere genres te kiezen. Deze genres haal ik in de app.get op en hierbij haal ik alleen de genres op die onder muziek vallen omdat ticketmaster ook kaarten verkoopt voor sportwedstijden bijvoorbeeld en dan zou een genre ook een sport kunnen zijn: 
+  classifications.forEach(classification => {
+	const segment = classification.segment;
+	if (segment?.name === "Music" && segment._embedded?.genres) {
+  	segment._embedded.genres.forEach(genre => {
+    	if (genre.name) {
+      	genresSet.add(genre.name);
+    	}
+  	});
+	}
+  });
 
 ## Feedback sessie 3
 In de les moesten wij ons werk tot nu toe presenteren als feedback sessie en ik was degene voor mijn groepje die dit ging doen. De feedback die we kregen vanuit deze presentatie was dat er een paar keer tekst stond die slecht leesbaar was. en zelf kwam ik nog met de vraag over een tweede API toevoegen voor het matchen omdat we nu geen artiesten los konden oproepen met de API van ticketmaster en dit is wel iets waarop wij willen matchen. dit vond Danny een goed plan maar we moesten wel goed kijken welke we zouden nemen omdat ik zelf met last.fm kwam maar die schijnt niet goed ondersteund te zijn. Als laatst wou ik nog weten hoe ik specifiek de concerten die je aanklikt op de overzicht pagina zichtbaar kan maken op de detail pagina. Hier moest ik het id van het concert voor gebruiken maar die moest ik eerst nog wel even nakijken want ik had nog geen id aangeroepen met de API maar hij is er. 
@@ -96,9 +125,12 @@ Maandag:
 Dinsdag:
 ik heb vandaag gewerkt aan de flow van pagina naar pagina zodat we de werking al kunnen testen en kunnen zien wat we daar missen;
 ik heb ook de registratie pagina afgemaakt met de verschillende voorwaardes voor het matchen: genre, leeftijd, geslacht, taalvoorkeur.
+Je kan nu de app volledig gebruiken van een account maken buiten het matchen om. 
 
 Woensdag:
 vandaag zijn we begonnen aan het matchen. we krijgen twee match pagina's. 1 voor een specifiek concert en 1 voor iemand die gelijke intresses heeft. we geven bij de registratie pagina match voorkeuren mee die we bij beide pagina's gaan ophalen. maar bij de 1 zullen we de favoriete genres niet meenemen omdat je wil matchen voor een specifiek concert inplaats van voor een algemene buddy.
+Ik heb vooral de front end van de matching gedaan omdat ik nog wat vragen had over hoe ik het in de server aan moest pakken.
+<img width="313" alt="screen" src="https://github.com/user-attachments/assets/dcc2059b-f23c-47a7-ac2d-e18ebed1f6f3" />
 
 Vrijdag:
 In week 8 heb ik vooral feedback gevraagd over de indeling van de appen een aantal keuzes qua matching. De drie hoofdvragen waren:
@@ -117,7 +149,7 @@ Dus stel: ik voeg iemand toe, dan checkt het systeem eerst of die ander mij ook 
 
 In de laatste les hebben wij de gekeken of hoever we van het eindproduct af zaten omdat we graag op vrijdag alles wilde inleveren. Ik heb zelf Tess en Eyso geholpen met hun delen die nog niet af waren in de site en ik ben bezig geweest met het netjes maken van de teamwiki. Richting het einde van de les gingen er meerdere dingen op de site stuk vanwege een merge met de dev en waren delen van oude code ineens weg. Dit was wel een beetje een gedoe maar dit was uiteindelijk opgelost omdat op een andere branch deze code gellukig nog wel stond.
 
-Voor vrijdag hadden wij een planning gemaakt om de laatste delen van de site te maken van 10:00 tot 14:00 en dan na 14:00 de puntjes op de i  zetten. ik ben erg blij dat dit onze planning was want als we dit maandag hadden gedaan hadden wij het niet gehaald want we waren tot 22:00 bezig inplaats van 14:00. We kwamen er achter dat er nog meer dingen niet klopte vanuit de merge van donderdag en niet iedereen was het eens met wat nog gedaan moest worden. 
+Voor vrijdag hadden wij een planning gemaakt om de laatste delen van de site te maken van 10:00 tot 14:00 en dan na 14:00 de puntjes op de i  zetten. ik ben erg blij dat dit onze planning was want als we dit maandag hadden gedaan hadden wij het niet gehaald want we waren tot 22:00 bezig inplaats van 14:00. We kwamen er achter dat er nog meer dingen niet klopte vanuit de merge van donderdag en niet iedereen was het eens met wat nog gedaan moest worden. Vooral de overview pagina was vooral veel werk omdat het weer op oude code leek en sommige code weer niet werkte dus ik ben nu een beetje bang dat er nog meer nu niet meer zo werkt als eerst.
 
 
 # week 10
