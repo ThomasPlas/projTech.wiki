@@ -112,11 +112,11 @@ Ik heb ervoor gekozen om aan de slag te gaan met Multer, omdat ik dat nodig heb 
 
 D.m.v. de uitleg op deze pagina (https://www.npmjs.com/package/multer) ben ik aan de slag gegaan. Ik had het nog niet gekoppeld aan MongoDB, maar had een dummy user en een locale uploads folder aangemaakt om dit mee uit te proberen.
 
-`// zorgt dat de uploads folder altijd bestaat`
- `const uploadDir = path.join(__dirname, 'uploads');`
- `if (!fs.existsSync(uploadDir)) {`
-   `fs.mkdirSync(uploadDir);`
- `}`
+`// zorgt dat de uploads folder altijd bestaat
+ const uploadDir = path.join(__dirname, 'uploads');
+ if (!fs.existsSync(uploadDir)) {
+   fs.mkdirSync(uploadDir);
+ }`
 
 In mijn profileSettings.ejs:
 
