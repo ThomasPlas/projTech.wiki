@@ -108,4 +108,6 @@ Wanneer je een match hebt vind je deze terug op de 'matches' pagina. Deze heb ik
 Om de interface wat levendiger te maken, gaf ik de 'like' button op de detailpagina een hartslaganimatie die afgaat bij het liken.
 
 <img width="63" alt="Scherm­afbeelding 2025-06-23 om 17 22 05" src="https://github.com/user-attachments/assets/a2dbcb2d-9021-456c-833a-39b7859431f3" />
+<img width="349" alt="Scherm­afbeelding 2025-06-23 om 17 37 00" src="https://github.com/user-attachments/assets/2a947778-81b7-47e5-8d35-27278a10a9d9" />
+
 
