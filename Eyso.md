@@ -37,7 +37,10 @@ Ik vroeg me af welke functies echt onmisbaar zijn voor gebruikers, dus heb ik jo
 
 * In de feedbacksessie kwam naar voren dat de datum vanuit de API niet gebruiksvriendelijk weergegeven werd. Dat was waardevolle feedback omdat ik er zelf inmiddels al een blinde vlek voor had ontwikkeld. Dit ging ik later fixen.
 
-Mijn uitdaging was om de data van de datums helder te tonen in een cardlayout. Ik had eigenlijk meteen al de gewenste vromgeving in mijn hoofd alleen vergde dat wat onderzoek naar hoe ik de informatie die uit de API kon manipuleren om alleen, en de manier waarop, te laten zien wat ik wou.
+Mijn uitdaging was om de data van de datums helder te tonen in een cardlayout. Ik had eigenlijk meteen al de gewenste vromgeving in mijn hoofd alleen vergde dat wat onderzoek naar hoe ik de informatie die uit de API kon manipuleren om alleen, en de manier waarop, te laten zien wat ik wou. Daarnaast heb ik bewust gekozen om de zoekbalk prominent bovenaan te plaatsen, zodat gebruikers direct konden zoeken op artiest of locatie. De filterknop heb ik in een opvallende kleur vormgegeven en dicht bij de zoekbalk geplaatst om een logische workflow te ondersteunen. Voor de sorteerfunctie heb ik getest of een aparte knop of in de dropdown filtermenu handiger was, en gekozen voor een snelle knop waarmee je in één klik kunt switchen tussen sorteren op alfabet of datum. Op deze manier kunnen gebruikers flexibel zoeken, filteren en sorteren, allemaal zonder de pagina te verlaten. Naast de filter heb ik ook een opvallende 'counter' toegevoegd waardoor gebruikers niet vergeten dat er momenteel filters zijn toegepast. Allemaal voor de gebruiksvriendelijkheid.
+<img width="313" alt="Scherm­afbeelding 2025-06-23 om 17 30 41" src="https://github.com/user-attachments/assets/3d0028af-5046-42fe-9016-f214f3dd3d13" />
+<img width="310" alt="Scherm­afbeelding 2025-06-23 om 17 21 09" src="https://github.com/user-attachments/assets/35fdb654-c242-478c-9272-71b4b07c661f" />
+
 
 
 # Week 6
