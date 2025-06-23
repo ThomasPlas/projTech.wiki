@@ -36,7 +36,9 @@ Samen met Thomas heb ik de stijlgids gemaakt. We zijn begonnen door een moodboar
 - Schetsen gemaakt
 
 Ik heb deze week met Eyso en Tessa gekeken naar welke pagina's er nodig zijn en hier een overzicht van gemaakt. We hebben het ontwerp ervan ook gelijk verdeeld onder ons drieën.
+
 <img width="247" alt="paginaverdeling" src="https://github.com/user-attachments/assets/0f3b940d-68fe-4315-a79a-68c9fbacdc0f" />
+
 
 
 ![WhatsApp Image 2025-06-13 at 15 18 29](https://github.com/user-attachments/assets/46f95488-7989-469e-a8f1-956888c37dc4)
