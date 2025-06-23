@@ -150,9 +150,15 @@ Op basis van die wireframes ben ik gestart met de overzichtspagina. Hier heb ik 
 
 Tijdens het bouwen ontstond er nog wat discussie over waar de sorteerfunctie het beste geplaatst kon worden en welke opties relevant waren voor onze gebruikers. Uiteindelijk hebben we gekozen voor sorteren op alfabet en datum. De sorteerfunctie hebben we als losse knop op de pagina geplaatst (en dus niet in het pop-up filtermenu), omdat dit duidelijker en sneller te vinden is voor de gebruiker. Ook zorgt het visueel voor meer balans op de pagina.
 
+<img width="310" alt="Scherm­afbeelding 2025-06-23 om 17 21 09" src="https://github.com/user-attachments/assets/25006a46-3d89-4935-a8e5-4a2d8c3637e5" />
+
+
 De filterknop is vormgegeven in een opvallende kleur, omdat we deze als belangrijkste actie op de pagina zien. De sorteerknop heeft een neutralere stijl. Beide knoppen blijven zichtbaar wanneer je door de concerten scrollt, zodat je altijd makkelijk kunt filteren of sorteren.
 
 De concerten zelf worden weergegeven in cards met data uit de Ticketmaster API. We hebben ervoor gekozen om per card alleen de belangrijkste info te tonen: afbeelding, titel, stad, datum en genre(s). Na een feedbackmoment bleek dat de datum niet zo handig werd weergegeven. Ik heb toen besloten om de datum bovenop de afbeelding te plaatsen. Hierdoor kwam er ook ruimte vrij om de locatie van het evenement toe te voegen op de card.
+
+<img width="312" alt="Scherm­afbeelding 2025-06-23 om 17 39 35" src="https://github.com/user-attachments/assets/16248cf5-4a52-4660-b71b-093698417995" />
+
 
 De teksten op de cards gebruiken afwisselend wit en paars om ze goed van elkaar te onderscheiden. Genres staan aan de rechterkant van de card voor wat extra symmetrie. Ook heb ik verschillende achtergrondkleuren gekozen voor genre en subgenre, zodat het verschil daartussen duidelijk is.
 
@@ -174,7 +180,16 @@ Wat we niet meenemen:
 Eyso is hierna deze pagina gaan stylen
 Op de detailpagina was er meer ruimte voor extra informatie, zoals de begintijd van het concert. Die heb ik een eigen achtergrondkleur gegeven en voorzien van een klokicoon zodat deze makkelijk opvalt.
 
+<img width="313" alt="Scherm­afbeelding 2025-06-23 om 17 21 51" src="https://github.com/user-attachments/assets/1b58b0f8-1521-40a0-81b8-84f26b415f46" />
+
+<img width="89" alt="Scherm­afbeelding 2025-06-23 om 17 22 10" src="https://github.com/user-attachments/assets/fe82e6ee-7132-438c-8d8c-1f5bde301f72" />
+
+
 Ik heb ook de favorietfunctie toegevoegd: een harticoon dat van leeg naar paars gevuld verandert als je een concert opslaat. Daarbij zit een kleine hartslaganimatie voor wat extra leven in de interface.
+
+<img width="63" alt="Scherm­afbeelding 2025-06-23 om 17 22 05" src="https://github.com/user-attachments/assets/788d058c-7708-4c06-bba8-7ef988a0da39" />
+<img width="349" alt="Scherm­afbeelding 2025-06-23 om 17 37 00" src="https://github.com/user-attachments/assets/44fd10fa-ee98-4f8e-b777-da726b015b38" />
+
 
 Onderaan de pagina vind je twee knoppen waarmee je kunt aangeven dat je naar dit concert gaat en matches wilt vinden. Deze zijn ontworpen door Thomas. Verder staat er nog een subtiele link naar Ticketmaster waarmee je direct tickets kunt kopen.
 
