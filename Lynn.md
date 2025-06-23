@@ -246,6 +246,62 @@ Ik heb verder gewerkt aan mijn pagina tot de commit van 13 juni, deze heet 'waar
 
 In mijn commits van deze week is te zien hoe ik stukje voor stukje de pagina werkend heb gemaakt, zodat de informatie wordt opgehaald uit de database en aangepast kan worden. Ik heb dit gedaan op basis van de code die is geschreven op de registratiepagina. De gekozen instellingen worden vanuit het registreren opgeslagen in de database. Op de instellingenpagina wordt die informatie weergegeven, en via de bewerk knop wordt dit ontgrendeld en kan het bijgewerkt worden. Ik heb steeds elk onderdeel volledig werkend gemaakt en gecommit voordat ik aan de volgende begon en ik heb steeds wat CSS changes tussendoor gedaan. Ook heb ik de overbodige CSS die ik er nog had staan, weggehaald. De pagina is zo goed als af, het is mij alleen niet gelukt om de uitlogknop helemaal werkend te maken. Ik heb het voor nu terug laten leiden naar de inlogpagina, zo is het idee in ieder geval helder.
 
+Hier volgt een toelichting van de belangrijkste code uit server.js.
+
+1. Uploadmap aanmaken
+
+const uploadDir = path.join(__dirname, 'uploads');
+if (!fs.existsSync(uploadDir)) {
+  fs.mkdirSync(uploadDir);
+}
+
+Controleert of de map uploads bestaat; zo niet, dan wordt deze aangemaakt. Dit is nodig voor het opslaan van geüploade bestanden (profielfoto’s). het voorkomt fouten bij het ontbreken van de map.
+
+
+2. Gebruiker ophalen via sessie
+
+const userId = req.session.user && req.session.user.id;
+if (!userId) {
+  return res.redirect('/');
+}
+
+Haalt de ingelogde gebruikers-ID uit de sessie. Als de gebruiker niet is ingelogd (geen sessie) wordt de gebruiker doorgestuurd naar de homepage. Dit is een belangrijke stap voor de beveiliging.
+
+
+3. Genres ophalen via externe API
+
+const urlGenres = `${process.env.API_URL_GENRES}?apikey=${process.env.API_KEY}`;
+const response = await fetch(urlGenres);
+
+Gebruikt de Ticketmaster API om de muziekgenres op te halen. Door process.env te gebruiken zijn de gevoelige gegevens veilig opgeslagen in het .env bestand.
+
+
+4. Taalvoorkeur correct afhandelen
+
+let gekozenTaal = taal;
+if (taal === 'anders') {
+  gekozenTaal = req.body.taalAnders || null;
+}
+
+De taalkeuze wordt automatisch aangepast als de gebruiker de optie anders kiest. Er kan dan een taal in een tekstvak getypt worden die wordt opgeslagen.
+
+
+5. Omgaan met één of meerdere genres
+
+genres: Array.isArray(genres) ? genres : [genres]
+
+Voorkomt fouten wanneer maar één genre is geselecteerd, want dan komt het als string binnen. Dit zorgt ervoor dat het altijd wordt omgezet naar een array.
+
+
+6. Afbeelding uploaden en pad opslaan
+
+if (req.file) {
+  updateData.imagePath = `/uploads/${req.file.filename}`;
+}
+
+Controleert of een afbeelding is geüpload. Als dat klopt wordt het pad opgeslagen in de database, zodat deze later weer kan worden weergegegeven.
+
+
 
 # Week 10
 (23/06-29/06)
