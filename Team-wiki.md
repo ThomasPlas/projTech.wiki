@@ -184,9 +184,6 @@ Op de detailpagina was er meer ruimte voor extra informatie, zoals de begintijd 
 
 <img width="313" alt="Scherm­afbeelding 2025-06-23 om 17 21 51" src="https://github.com/user-attachments/assets/1b58b0f8-1521-40a0-81b8-84f26b415f46" />
 
-<img width="89" alt="Scherm­afbeelding 2025-06-23 om 17 22 10" src="https://github.com/user-attachments/assets/fe82e6ee-7132-438c-8d8c-1f5bde301f72" />
-
-
 Ik heb ook de favorietfunctie toegevoegd: een harticoon dat van leeg naar paars gevuld verandert als je een concert opslaat. Daarbij zit een kleine hartslaganimatie voor wat extra leven in de interface.
 
 <img width="63" alt="Scherm­afbeelding 2025-06-23 om 17 22 05" src="https://github.com/user-attachments/assets/788d058c-7708-4c06-bba8-7ef988a0da39" />
