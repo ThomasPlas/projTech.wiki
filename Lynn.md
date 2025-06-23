@@ -17,7 +17,7 @@ Ik heb naast de opdrachten uit de les ook geoefend op Codecademy met Javascript,
 - Gekozen om een matching app voor concerten te maken
 - Figma gestart, gewerkt aan Stylesheet
 
-Deze week ben ik ingedeeld in een groepje met Thomas, Eyso, Juriën en Tessa. We hebben in die les ook gelijk bepaald wat we wilden gaan maken. We hadden 3 beginideeën: huisdier uitlaatservice, vind een reisbuddy en vind een concertbuddy. We hadden niet echt een voorkeur voor een specifiek idee, dus we hebben een keuze gemaakt door te kijken naar waar we de beste API bij konden vinden. Reisbuddy leek ons al snel te uitgebreid, omdat we dan te maken zouden krijgen met locaties verspreidt over de hele wereld. De uitlaatservice was lastig doordat we er niet echt een API bij konden vinden, dus dan zouden we zelf alle data moeten verzinnen. Ik zag een API van concerten/evenementen uit Ticketmaster voorbijkomen die goed te implementeren leek, dus uiteindelijk hebben we gekozen voor vind een concertbuddy.
+Deze week ben ik ingedeeld in een groepje met Thomas, Eyso, Juriën en Tessa. We hebben besproken wat iedereens teamrol zou worden. Thomas en Juriën gingen backend doen en Eyso, Tessa en ik frontend. Ik wilde er ook een stukje backend bij doen, omdat mij dat interessant en uitdagend leek. We hebben in die les ook gelijk bepaald wat we wilden gaan maken. We hadden 3 beginideeën: huisdier uitlaatservice, vind een reisbuddy en vind een concertbuddy. We hadden niet echt een voorkeur voor een specifiek idee, dus we hebben een keuze gemaakt door te kijken naar waar we de beste API bij konden vinden. Reisbuddy leek ons al snel te uitgebreid, omdat we dan te maken zouden krijgen met locaties verspreidt over de hele wereld. De uitlaatservice was lastig doordat we er niet echt een API bij konden vinden, dus dan zouden we zelf alle data moeten verzinnen. Ik zag een API van concerten/evenementen uit Ticketmaster voorbijkomen die goed te implementeren leek, dus uiteindelijk hebben we gekozen voor vind een concertbuddy.
 
 We hebben het concept verder uitgewerkt: Concertbuddy is een matching app waarmee muziekliefhebbers elkaar kunnen vinden om samen naar concerten te gaan. Matching gebeurt op basis van de voorkeuren van de gebruiker met betrekking tot concerten (genre’s, artiesten, sfeer, locatie) en de gebruikers waarmee zij gematcht willen worden (leeftijd, geslacht, provincie).
 
@@ -33,6 +33,15 @@ Samen met Thomas heb ik de stijlgids gemaakt. We zijn begonnen door een moodboar
 ## Wat heb ik gedaan?
 - Bepaald hoeveel/welke pagina’s er nodig zijn en het ontwerpen hiervan verdeeld over Eyso, Tessa en mij
 - Ik ga de matchmaking pagina, chat/community pagina en de profielinstellingen pagina ontwerpen
+- Schetsen gemaakt
+
+Ik heb deze week met Eyso en Tessa gekeken naar welke pagina's er nodig zijn en hier een overzicht van gemaakt. We hebben het ontwerp ervan ook gelijk verdeeld onder ons drieën.
+<img width="247" alt="paginaverdeling" src="https://github.com/user-attachments/assets/0f3b940d-68fe-4315-a79a-68c9fbacdc0f" />
+
+
+![WhatsApp Image 2025-06-13 at 15 18 29](https://github.com/user-attachments/assets/46f95488-7989-469e-a8f1-956888c37dc4)
+![WhatsApp Image 2025-06-13 at 15 18 29 (1)](https://github.com/user-attachments/assets/23dd3bed-e1ed-4421-ba7d-53124373514d)
+
 
 
 # Week 4
