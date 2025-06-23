@@ -60,9 +60,6 @@ const upload = multer({ storage: storage });
 
 De focus lag deze week op het verder verbeteren van bestaande functies en het verwerken van feedback. Er zijn geen grote nieuwe features toegevoegd, maar wel meerdere kleine verbeteringen in gebruiksvriendelijkheid en foutafhandeling.
 
-### Feedback sessie 3
-
-
 
 ---
 
