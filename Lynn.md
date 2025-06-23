@@ -48,7 +48,7 @@ Ik heb deze week met Eyso en Tessa gekeken naar welke pagina's er nodig zijn en 
 <img width="247" alt="paginaverdeling" src="https://github.com/user-attachments/assets/0f3b940d-68fe-4315-a79a-68c9fbacdc0f" />
 
 
-Toen ben ik mijn eerste ideeën voor de mogelijke instellingenpagina lay-out gaan schetsen.
+Toen ben ik mijn eerste ideeën voor de mogelijke instellingenpagina lay-out gaan schetsen. Ik ben specifiek begonnen met die pagina, omdat die op dat moment de hoogste prioriteit had. We zouden later een beter beeld kunnen volmen bij de matchingpagina, wanneer er al was besloten wat voor informatie over de gebruikers en concerten er precies nodig is. Daarom was het belangrijk om eerst die informatie vast te stellen.
 
 ![WhatsApp Image 2025-06-13 at 15 18 29](https://github.com/user-attachments/assets/46f95488-7989-469e-a8f1-956888c37dc4)
 ![WhatsApp Image 2025-06-13 at 15 18 29 (1)](https://github.com/user-attachments/assets/23dd3bed-e1ed-4421-ba7d-53124373514d)
@@ -61,7 +61,16 @@ Toen ben ik mijn eerste ideeën voor de mogelijke instellingenpagina lay-out gaa
 - Begonnen met onderzoek doen waaruit ik de instellingenpagina kan onderbouwen
 - Best practices voor het maken van een instellingenpagina opgezocht
 
-Om een duidelijk beeld te krijgen van wat er allemaal op de pagina moet komen ben ik begonnen met het vaststellen van de gebruikersbelangen. Wat wil de gebruiker allemaal aan kunnen passen?
+Deze week hadden we definitief besloten wie welke pagina ging coderen. Ik ga de front- en backend van de instellingenpagina doen.
+
+Om een duidelijk beeld te krijgen van wat er allemaal op de pagina moet komen ben ik begonnen met het vaststellen van de gebruikersbelangen. Dit heb ik vastgesteld door de lay-out van 5 verschillende apps met elkaar te vergelijken en de gevonden patronen toe te passen. Ik heb ervoor gekozen om apps die met instellingen over persoonlijke informatie werken te vergelijken, omdat dat het dichtste in de buurt komt bij waar wij mee bezig zijn.
+
+![Frame 1 (1)](https://github.com/user-attachments/assets/e84560ab-d809-44d3-bc01-7aef9c23bd50)
+
+Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. Dan komen instellingen over de content/mensen die je te zien krijgt binnen de app. Onderaan kun je uitloggen en staan de support instellingen zoals terms of service en community guidelines.
+Kort gezegd staan de instellingen gerangschikt van persoonlijk (bovenaan) naar globaal (onderaan).
+
+Dus, wat wil de gebruiker allemaal aan kunnen passen?
 1. Alle informatie die tijdens de onboarding is ingesteld
 2. Accountmanagement: aanpassen van email/telefoonnummer, gebruikersnaam en wachtwoord, geboortedatum, geslacht, provincie, bio, account verwijderen.
 3. Mijn concertvoorkeuren: genre’s, artiesten, sfeer, locatie/provincie.
