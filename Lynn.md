@@ -112,15 +112,12 @@ Ik heb ervoor gekozen om aan de slag te gaan met Multer, omdat ik dat nodig heb 
 
 D.m.v. de uitleg op deze pagina (https://www.npmjs.com/package/multer) ben ik aan de slag gegaan. Ik had het nog niet gekoppeld aan MongoDB, maar had een dummy user en een locale uploads folder aangemaakt om dit mee uit te proberen.
 
-`// zorgt dat de uploads folder altijd bestaat
- const uploadDir = path.join(__dirname, 'uploads');
- if (!fs.existsSync(uploadDir)) {
-   fs.mkdirSync(uploadDir);
- }`
-
 In mijn profileSettings.ejs:
 
 `<form action="/profile-settings" method="POST" enctype="multipart/form-data">`
+
+In server.js:
+`Original file line numberDiff line numberDiff line change@@ -148,6 +148,63 @@ app.get('/profile', function(req, res) {});// profile settingsapp.get('/profile-settings', function(req, res) {    res.render('pages/profileSettings');const multer = require('multer');const path = require('path');const fs = require('fs');const port = 3000;// zorgt dat de uploads folder altijd bestaatconst uploadDir = path.join(__dirname, 'uploads');if (!fs.existsSync(uploadDir)) {  fs.mkdirSync(uploadDir);}// EJS view engineapp.set('view engine', 'ejs');// Middleware om URL-encoded form data te verwerkenapp.use(express.urlencoded({ extended: true }));app.use('/uploads', express.static(uploadDir));app.use('/public', express.static(path.join(__dirname, 'public')));// Multer storage configuratieconst storage = multer.diskStorage({  destination: (req, file, cb) => {    cb(null, 'uploads/');  },  filename: (req, file, cb) => {    const ext = path.extname(file.originalname);    const uniqueName = Date.now() + '-' + Math.round(Math.random() * 1e9) + ext;    cb(null, uniqueName);  }});const upload = multer({ storage });// In-memory user data (vervang door database)let user = {  username: 'johndoe',  email: 'john@example.com',  profilePic: null};// Render profile settings pageapp.get('/profile-settings', (req, res) => {  res.render('pages/profileSettings', { user });});// formulier uploadenapp.post('/profile-settings', upload.single('profilePic'), (req, res) => {  const { username, email } = req.body;  user.username = username;  user.email = email;  if (req.file) {    user.profilePic = req.file.filename;  }  // terug naar profile settings page  res.redirect('/profile-settings');});app.listen(port, () => {  console.log(`Server running at http://localhost:${port}`);});`
 
 # Week 6
 (26/05-01/06)
