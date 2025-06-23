@@ -11,8 +11,8 @@ Tess
 
 Dit is de eindversie van de login pagina. Zoals je hier ziet is de submit button ook consistent met de buttons op de registreer pagina. Je kan nu op een linkje klikken om te registreren en er is een button die je naar de homepagina leidt zonder te moeten registreren/inloggen. Deze button is iets anders dan de andere buttons omdat het een andere functie heeft, maar het wel duidelijk moet zijn dat het een actie is.
 
-## registration
-we hadden eerst de registratie en login pagina op 1 staan meer omdat we dan makkelijk konden checken of de functies werkte. Later hebben we de registratie onderdelen naar de registration pagina gezet en hierbij hebben wij meer filters toegevoegd.
+## Registration
+We hadden eerst de registratie en login pagina op 1 staan meer omdat we dan makkelijk konden checken of de functies werkte. Later hebben we de registratie onderdelen naar de registration pagina gezet en hierbij hebben wij meer filters toegevoegd.
 
 We willen de registratie veel informatie ophalen van de gebruiker maar het moet niet te lang worden qua vragen want we willen niet dat de gebruiker geen account aanmaakt omdat het te veel stappen heeft.
 Onze afwegingen voor de informatie die wij binnenhalen: 
