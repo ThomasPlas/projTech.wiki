@@ -33,7 +33,22 @@ Toen zijn we job stories op gaan zetten, ieder bedacht er 5. Ik heb deze in mijn
 5. Wanneer ik bij iemand naar voren kom als een potentiële match, wil ik niet dat er allerlei gevoelige persoonsgegevens (woonplaats, exacte leeftijd, ect) bekend worden gemaakt maar wil ik dat deze in de achtergrond worden gebruikt om matches te vinden, zodat mijn gegevens veilig zijn tegen onbekenden.
 
 We hebben hierna een requirements list opgesteld op basis van alle job stories:
-
+Concert Zoeken & Filteren
+- Gebruikers kunnen zoeken op genre, datum en locatie.
+- Concerten moeten gesorteerd kunnen worden op datum of afstand.
+- Filters moeten meerdere criteria tegelijk ondersteunen.
+Concert Selecteren
+- Gebruikers kunnen een concert toevoegen aan hun favorieten.
+- Concerten moeten gemarkeerd kunnen worden met een "favorieten" knop.
+- Concerten kunnen worden bekeken op een favorietenpagina.
+Matchen
+- Gebruikers met dezelfde concertinteresses worden automatisch gematcht.
+- De match moet gebaseerd zijn op gedeelde muziek- en profielvoorkeuren.
+- Gebruikers ontvangen notificaties bij een succesvolle match.
+Technische Vereisten
+- Integratie van Ticketmaster API voor concertdata.
+- Integratie van Spotify API voor muzieksmaak (optioneel).
+- Gebruikers kunnen inloggen met accounts (e-mail/wachtwoord).
 
 Samen met Thomas heb ik de stijlgids gemaakt. We zijn begonnen door een moodboard te maken voor de look-and-feel van de app. Bij concerten hangt meestal een hele typerende samenstelling: je bevindt je in een donkere zaal waarbij de gekleurde verlichting grotendeels de sfeer bepaalt, samen met de staging props (en natuurlijk de muziek zelf). De verlichting is zo afgesteld, dat het de gevoelens die opkomen bij de bepaalde muziek verder versterkt. Ze werken samen om de juiste sfeer over te brengen op het publiek. Dit principe willen we doortrekken naar onze app. De gebruiker moet vanuit het ontwerp van de app al het gevoel krijgen dat de inhoud concerten betreft. Daarom hebben we gekeken naar de sfeerverlichting bij concerten en is dit grotendeels naar voren gekomen in het moodboard. Veelvoorkomende kleuren waren paars en blauw, dus hebben we deze als onze accentkleuren gekozen naast zwart, grijs en wit voor de achtergronden en tekst. Dit zorgt voor genoeg contrast voor de leesbaarheid en gebruiksvriendelijkheid van de app.
 
@@ -53,6 +68,7 @@ Ik heb deze week met Eyso en Tessa gekeken naar welke pagina's er nodig zijn en 
 
 
 Toen ben ik mijn eerste ideeën voor de mogelijke instellingenpagina lay-out gaan schetsen. Ik ben specifiek begonnen met die pagina, omdat die op dat moment de hoogste prioriteit had. We zouden later een beter beeld kunnen volmen bij de matchingpagina, wanneer er al was besloten wat voor informatie over de gebruikers en concerten er precies nodig is. Daarom was het belangrijk om eerst die informatie vast te stellen.
+Ik heb gekeken naar apps zoals Pinterest en Instagram ter inspiratie. Daarnaast heb ik rekening gehouden met de stijlgids door bijvoorbeeld ronde knoppen te gebruiken.
 
 ![WhatsApp Image 2025-06-13 at 15 18 29](https://github.com/user-attachments/assets/46f95488-7989-469e-a8f1-956888c37dc4)
 ![WhatsApp Image 2025-06-13 at 15 18 29 (1)](https://github.com/user-attachments/assets/23dd3bed-e1ed-4421-ba7d-53124373514d)
@@ -63,7 +79,6 @@ Toen ben ik mijn eerste ideeën voor de mogelijke instellingenpagina lay-out gaa
 ## Wat heb ik gedaan?
 - Coderen van de pagina’s verdeeld
 - Begonnen met onderzoek doen waaruit ik de instellingenpagina kan onderbouwen
-- Best practices voor het maken van een instellingenpagina opgezocht
 
 Deze week hadden we definitief besloten wie welke pagina ging coderen. Ik ga de front- en backend van de instellingenpagina doen.
 
@@ -85,23 +100,15 @@ Dus, wat wil de gebruiker allemaal aan kunnen passen?
 8. (Support: help, about)
 
 De feedbacksessie op 16/05:
-Meteen een account moeten maken voordat je een app kan gebruiken kan voor sommige gebruikers een reden zijn om de app gelijk te verwijderen. Daarom is het een goed idee om sommige functionaliteiten toegankelijk te maken d.m.v. een demo account. Zo vergroot je de kans dat een gebruiker benieuwd wordt naar de volledige app en een account aanmaakt. Maak gebruik van templating voor de terugkomende onderdelen op de website. Het was goed dat ik eerst ben begonnen met onderzoek doen, zodat ik mijn ontwerp kan onderbouwen. Hier ga ik mee verder.
+Meteen een account moeten maken voordat je een app kan gebruiken kan voor sommige gebruikers een reden zijn om de app gelijk te verwijderen. Daarom is het een goed idee om sommige functionaliteiten toegankelijk te maken d.m.v. een demo account. Zo vergroot je de kans dat een gebruiker benieuwd wordt naar de volledige app en een account aanmaakt. Maak gebruik van templating voor de terugkomende onderdelen op de website. Het was goed dat ik eerst ben begonnen met onderzoek doen, zodat ik mijn ontwerp kan onderbouwen.
 
 
 # Week 5
 (19/05 - 25/05)
 ## Wat heb ik gedaan?
--	Multer op de profileSettings page en (moet nog gekoppeld aan MongoDB)
--	Deskresearch: verschillende instellingenpagina’s + best practices
+-	Multer op de profileSettings page en (nog niet gekoppeld aan MongoDB)
 
-## Deskresearch
-Ik heb gekeken naar de instellingenpagina’s bij verschillende apps: Ticketmaster, Pinterest, Instagram, TikTok en Tinder. Ik heb genoteerd welke patronen steeds terugkeren en waarin de pagina’s van elkaar verschillen.
-![Frame 1 (1)](https://github.com/user-attachments/assets/2f134a9c-df30-41b0-ab37-4e5e5286725f)
-
-
-### Conclusie
-Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. Dan komen instellingen over de content/mensen die je te zien krijgt binnen de app. Onderaan kun je uitloggen en staan de support instellingen zoals terms of service en community guidelines.
-
+Ik heb ervoor gekozen om aan de slag te gaan met Multer, omdat ik dat nodig heb op mijn pagina om form data op te halen en aan te passen.
 
 # Week 6
 (26/05-01/06)
