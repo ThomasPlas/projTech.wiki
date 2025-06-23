@@ -117,6 +117,7 @@ In mijn profileSettings.ejs:
 `<form action="/profile-settings" method="POST" enctype="multipart/form-data">`
 
 In server.js:
+
 `app.get('/profile-settings', function(req, res) {
     res.render('pages/profileSettings');
 const multer = require('multer');
