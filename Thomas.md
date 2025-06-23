@@ -154,4 +154,4 @@ Voor vrijdag hadden wij een planning gemaakt om de laatste delen van de site te 
 
 
 # week 10
-inleveren en presentatie
+Wij wouden graag alles vrijdag inleveren maar het bleek meer werk te zijn dan wij hadden verwacht had ik eerst een dealine gesteld aan iedereen om zondag avond al hun wikis af te hebben maar deze werd verplaatst naar maandag 14:00 omdat niet iedereen in het weekend tijd had gehad om alles compleet te maken. Ik heb samen met Jurien alle code doorgelopen voor gekken dingen en we hebben alle id's, classes, functions, variabele, constante omgezet naar camelcase omdat wij dit hadden afgesproken aan het begin van het blok maar dit was niet bij iedereen goed gegaan dus wij zijn door de volledige site heen gegaan om het zo goed mogelijk op te lossen. Hierna heb ik de video gemaakt van een rondleiding door de site terwijl de rest nog bezig was met het schrijven van hun wiki, teamwiki en design rationale want ik was de enige die zondag dat al af had. We leveren nu alles rond 16:00 in. We missen alleen nog wat wiki uitleg van eyso maar we denken dat hij dit vanavond nog voor de deadline toevoegd en dan extra inleverd.
