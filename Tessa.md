@@ -53,7 +53,7 @@ Toen ik dat een beetje af had ben ik begonnen aan de footer. We hebben hier een 
  
  
 ## Feedbacksessie 1
-In deze feedbacksessie heb ik de profielpagina laten zien en de footer. Ik heb hier niet veel feedback op gehad omdat het nog niet bijzonder veel werk was. Wel dat ik online kon opzoeken hoe ik de footer links actief kan maken dus wanneer je op home staat dat die dan een andere kleur heeft. 
+In deze feedbacksessie hadden we nog niet echt veel werk omdat we net alles verdeeld hadden en nog bezig waren met de wireframes en de eerste basis HTMl en CSS. Wel kreeg ik de opmerking dat bij de verdeling ik meer schermen had bijd e anderen maar ik heb toen uitgelegd dat we het ook verdeeld hadden gebaseerd op de moeilijkheidsgraad.
 
 
 # Week 5
@@ -68,6 +68,9 @@ In deze week heb ik ook nog veel gezocht naar fonts voor op alle pagina’s. Ik 
 * Bungee: deze sprak me wel aan maar ik vond hem er toch net niet bijpassen.
 
 Toen probeerde ik ‘Staatliches’ en deze vond ik heel mooi op onze pagina’s en was goed leesbaar. Voor de bodytekst had ik Poppins geprobeerd omdat ik daar al bekend mee was en deze was goed leesbaar. Ik heb het toen aan mijn groepje laten zien en iedereen was er eigenlijk heel enthousiast over!
+
+## Feedbacksessie 2
+In deze feedbacksessie heb ik de profielpagina laten zien en de footer. Ik heb hier niet veel feedback op gehad omdat het nog niet bijzonder veel werk was.
 
 
 # Week 6
@@ -92,4 +95,7 @@ Tijdens deze feedbacksessie heb ik veel feedback gevraagd op de registratiepagin
 2. Kleur tekst knoppen duidelijk leesbaar? Met een contrast checker even checken. Kijken naar consistentie voor de submit knop en en andere knoppen qua tekst en kleur.
 3. Scheiding maken tussen matchingvoorkeuren en form? Nee want als je iets invult scrolt die autmatisch verder.
 4. Choose file knop bij profielfoto andere kleur geven? Is wel opzicht te doen maar geen prioriteit. Naar de CSS mogelijkheden kijken.
+
+# Week 9
+Deze week ben ik bezig geweest met het stylen van de profiel pagina. Dus waar je komt als je een account hebt aangemaakt. Omdat ik hier al een opzetje voor had heb ik wat dingen daarvan kunnen overnemen. Toen heb ik me gefocust op de favoriete genres, events waar je naartoe gaat en favorieten (events). Deze kan je dus zien op je account en dit moest ik allemaal stylen. Ik heb de events zo gestyled dat het hetzelfde is als op de homepagina. Toen moest ik ze horizontaal scrollbaar maken. Dit heeft wat tijd gekost maar is uiteindelijk allemaal gelukt. Ook je matchvoorkeuren kan je nu netjes zien op je profiel. 
 
