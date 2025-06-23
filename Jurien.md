@@ -11,7 +11,7 @@ Begonnen met GitHub aan te maken en op iedereen zijn computer te krijgen
 
 ## Week 4
 
-Een database aan gemaakt en in het project een connectie gemaakt.
+Een database aan gemaakt en in het project een connectie gemaakt. Begin gemaakt aan het versturen van data naar de database.
 
 ### Feedback sessie 1
 
@@ -23,6 +23,9 @@ Begonnen aan de pagina account maken. Het versturen van data naar de database en
 
 
 ### Feedback sessie 2
+
+
+Tijdens de feedback sessie heb ik de bestand upload functie laten zien. Hier had ik verder geen vragen over omdat we dit eigenlijk de dag hiervoor hadden besproken. 
 
 ## Week 6
 
