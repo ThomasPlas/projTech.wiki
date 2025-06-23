@@ -1,22 +1,29 @@
-Elke week start begint met de datum en een bulletpoint samenvatting, vervolgens ga ik daar dieper op in.
+Elke week begint met het datumbereik en een bulletpoint samenvatting, vervolgens ga ik dieper in op de genoemde punten.
 
 # Week 1
 (14/04 - 20/04)
 ## Wat heb ik gedaan?
--	Klassikale les gevolgd
--	Thuis in vrije tijd coderen geoefend op Codecademy
+- Kennis terug opgehaald
+- Thuis in vrije tijd coderen geoefend op Codecademy
 
-Ik heb naast de opdrachten uit de les ook geoefend met Javascript op Codecademy, om zo weer alles naar boven te halen.
+Ik heb naast de opdrachten uit de les ook geoefend op Codecademy met Javascript, om zo weer alles naar boven te halen.
 
 
 # Week 2
 (21/04 - 27/04)
 ## Wat heb ik gedaan?
--	Klassikale les + groepjes gemaakt
--	API Ticketmaster gevonden
--	Gekozen om een matching app voor concerten te maken
--	Figma gestart, gewerkt aan Stylesheet
+- Groepjes gemaakt
+- API Ticketmaster gevonden
+- Gekozen om een matching app voor concerten te maken
+- Figma gestart, gewerkt aan Stylesheet
 
+Deze week ben ik ingedeeld in een groepje met Thomas, Eyso, Juriën en Tessa. We zijn gaan bedenken wat we wilden gaan maken. We hadden 3 beginideeën: huisdier uitlaatservice, vind een reisbuddy en vind een concertbuddy. We hadden niet echt een voorkeur voor een specifiek idee, dus we hebben een keuze gemaakt door te kijken naar waar we de beste API bij konden vinden. Dat is concertbuddy geworden, met de Ticketmaster API.
+
+We hebben het concept verder uitgewerkt: Concertbuddy is een matching app waarmee muziekliefhebbers elkaar kunnen vinden om samen naar concerten te gaan. Matching gebeurt op basis van de voorkeuren van de gebruiker met betrekking tot concerten (genre’s, artiesten, sfeer, locatie) en de gebruikers waarmee zij gematcht willen worden (leeftijd, geslacht, provincie).
+
+De doelgroep: Onze doelgroep bestaat uit jongeren tussen de 18 en 30 jaar die sociaal en muzikaal zijn. Ze wonen vaak in stedelijke gebieden en zijn veelal studenten of young professionals die verhuisd zijn voor studie of werk. Hierdoor hebben ze niet altijd een vaste concertbuddy in de buurt en staan ze open voor nieuwe connecties of hun vrienden delen niet altijd dezelfde muzieksmaak of houden simpelweg niet van concerten, waardoor ze vaak alleen blijven zitten met een ticket of een gemiste kans.
+
+stylesheet:
 ![Frame 1](https://github.com/user-attachments/assets/6e5e9914-faf5-429a-81a8-a96182574011)
 
 
@@ -24,16 +31,16 @@ Ik heb naast de opdrachten uit de les ook geoefend met Javascript op Codecademy,
 # Week 3
 (05/05 - 11/05)
 ## Wat heb ik gedaan?
--	Bepaald hoeveel/welke pagina’s er nodig zijn en het ontwerpen hiervan verdeeld over Eyso, Tessa en mij
--	Ik ga de matchmaking pagina, chat/community pagina en de profielinstellingen pagina ontwerpen
+- Bepaald hoeveel/welke pagina’s er nodig zijn en het ontwerpen hiervan verdeeld over Eyso, Tessa en mij
+- Ik ga de matchmaking pagina, chat/community pagina en de profielinstellingen pagina ontwerpen
 
 
 # Week 4
 (12/05 - 18/05)
 ## Wat heb ik gedaan?
--	Coderen van de pagina’s verdeeld
--	Begonnen met het ontwerpen van de instellingenpagina
--	Best practices voor het maken van een instellingenpagina opgezocht
+- Coderen van de pagina’s verdeeld
+- Begonnen met het ontwerpen van de instellingenpagina
+- Best practices voor het maken van een instellingenpagina opgezocht
 
 ### Ontwerp instellingenpagina
 
@@ -71,9 +78,11 @@ Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan 
 
 
 # Week 6
-
+(26/05-01/06)
+- eindoplevering special
 
 # Week 7
+(02/06-08/06)
 
 
 # Tussentijdse reflectie
@@ -82,9 +91,14 @@ STARR
 
 
 # Week 8
+(09/06-15/06)
+- in het weekend niet zo veel kunnen doen door mijn verjaardag
 
 
 # Week 9
+(16/06-22/06)
 
 
 # Week 10
+(23/06-29/06)
+- eindoplevering
