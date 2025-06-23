@@ -123,24 +123,24 @@ In server.js:
 const multer = require('multer');
 const path = require('path');
 const fs = require('fs');
-const port = 3000;
+const port = 3000;`
 
-// zorgt dat de uploads folder altijd bestaat
+`// zorgt dat de uploads folder altijd bestaat
 const uploadDir = path.join(__dirname, 'uploads');
 if (!fs.existsSync(uploadDir)) {
   fs.mkdirSync(uploadDir);
-}
+}`
 
-// EJS view engine
-app.set('view engine', 'ejs');
+`// EJS view engine
+app.set('view engine', 'ejs');`
 
-// Middleware om URL-encoded form data te verwerken
-app.use(express.urlencoded({ extended: true }));
+`// Middleware om URL-encoded form data te verwerken
+app.use(express.urlencoded({ extended: true }));`
 
-app.use('/uploads', express.static(uploadDir));
-app.use('/public', express.static(path.join(__dirname, 'public')));
+`app.use('/uploads', express.static(uploadDir));
+app.use('/public', express.static(path.join(__dirname, 'public')));`
 
-// Multer storage configuratie
+`// Multer storage configuratie
 const storage = multer.diskStorage({
   destination: (req, file, cb) => {
     cb(null, 'uploads/');
@@ -150,21 +150,21 @@ const storage = multer.diskStorage({
     cb(null, uniqueName);
   }
 });
-const upload = multer({ storage });
+const upload = multer({ storage });`
 
-// In-memory user data (vervang door database)
+`// In-memory user data (vervang door database)
 let user = {
   username: 'johndoe',
   email: 'john@example.com',
   profilePic: null
-};
+};`
 
-// Render profile settings page
+`// Render profile settings page
 app.get('/profile-settings', (req, res) => {
   res.render('pages/profileSettings', { user });
-});
+});`
 
-// formulier uploaden
+`// formulier uploaden
 app.post('/profile-settings', upload.single('profilePic'), (req, res) => {
   const { username, email } = req.body;
   user.username = username;
@@ -174,9 +174,9 @@ app.post('/profile-settings', upload.single('profilePic'), (req, res) => {
   }
   // terug naar profile settings page
   res.redirect('/profile-settings');
-});
+});`
 
-app.listen(port, () => {
+`app.listen(port, () => {
   console.log(`Server running at http://localhost:${port}`);
 });`
 
