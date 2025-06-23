@@ -148,6 +148,9 @@ Ik wou graag dat de eerst volgende card steeds van de andere kant het scherm in 
 Eyso styling:
 Op basis van die wireframes ben ik gestart met de overzichtspagina. Hier heb ik de zoekbalk, filterknop en sorteerknop toegevoegd. Deze onderdelen moesten uiteindelijk allemaal functioneel worden.
 
+<img width="274" alt="Scherm­afbeelding 2025-06-23 om 17 28 35" src="https://github.com/user-attachments/assets/ce1992e3-a25c-4557-978c-214564aa21a2" />
+<img width="313" alt="Scherm­afbeelding 2025-06-23 om 17 30 41" src="https://github.com/user-attachments/assets/7c7aa59f-5da8-428e-92ef-ee323504ef40" />
+
 Tijdens het bouwen ontstond er nog wat discussie over waar de sorteerfunctie het beste geplaatst kon worden en welke opties relevant waren voor onze gebruikers. Uiteindelijk hebben we gekozen voor sorteren op alfabet en datum. De sorteerfunctie hebben we als losse knop op de pagina geplaatst (en dus niet in het pop-up filtermenu), omdat dit duidelijker en sneller te vinden is voor de gebruiker. Ook zorgt het visueel voor meer balans op de pagina.
 
 <img width="310" alt="Scherm­afbeelding 2025-06-23 om 17 21 09" src="https://github.com/user-attachments/assets/25006a46-3d89-4935-a8e5-4a2d8c3637e5" />
@@ -156,9 +159,10 @@ Tijdens het bouwen ontstond er nog wat discussie over waar de sorteerfunctie het
 De filterknop is vormgegeven in een opvallende kleur, omdat we deze als belangrijkste actie op de pagina zien. De sorteerknop heeft een neutralere stijl. Beide knoppen blijven zichtbaar wanneer je door de concerten scrollt, zodat je altijd makkelijk kunt filteren of sorteren.
 
 De concerten zelf worden weergegeven in cards met data uit de Ticketmaster API. We hebben ervoor gekozen om per card alleen de belangrijkste info te tonen: afbeelding, titel, stad, datum en genre(s). Na een feedbackmoment bleek dat de datum niet zo handig werd weergegeven. Ik heb toen besloten om de datum bovenop de afbeelding te plaatsen. Hierdoor kwam er ook ruimte vrij om de locatie van het evenement toe te voegen op de card.
+<img width="102" alt="Scherm­afbeelding 2025-06-23 om 17 21 40" src="https://github.com/user-attachments/assets/5f8a9a98-5082-403c-97b5-2e941b297a50" />
+
 
 <img width="312" alt="Scherm­afbeelding 2025-06-23 om 17 39 35" src="https://github.com/user-attachments/assets/16248cf5-4a52-4660-b71b-093698417995" />
-
 
 De teksten op de cards gebruiken afwisselend wit en paars om ze goed van elkaar te onderscheiden. Genres staan aan de rechterkant van de card voor wat extra symmetrie. Ook heb ik verschillende achtergrondkleuren gekozen voor genre en subgenre, zodat het verschil daartussen duidelijk is.
 
