@@ -156,7 +156,10 @@ Tijdens het bouwen ontstond er nog wat discussie over waar de sorteerfunctie het
 <img width="310" alt="Scherm­afbeelding 2025-06-23 om 17 21 09" src="https://github.com/user-attachments/assets/25006a46-3d89-4935-a8e5-4a2d8c3637e5" />
 
 
-De filterknop is vormgegeven in een opvallende kleur, omdat we deze als belangrijkste actie op de pagina zien. De sorteerknop heeft een neutralere stijl. Beide knoppen blijven zichtbaar wanneer je door de concerten scrollt, zodat je altijd makkelijk kunt filteren of sorteren.
+De filterknop is vormgegeven in een opvallende kleur, omdat we deze als belangrijkste actie op de pagina zien. De sorteerknop heeft een neutralere stijl. Beide knoppen blijven zichtbaar wanneer je door de concerten scrollt, zodat je altijd makkelijk kunt filteren of sorteren. Het filtermenu is uiteindelijk als popup gebouwd die het volledige schermoppervlakte inneemt. Het menu en de input types heb ik vervolgens naar onze huisstijl gestyled. Ook heb ik voor de gebruiksvriendelijkheid nog een filter count toegevoegd zodat gebruikers weten dat er wel of geen filters zijn toegepast tijdens het scrollen op de pagina. Met hulp van Thomas is het filteren vervolgens functioneel gemaakt.
+
+<img width="312" alt="Scherm­afbeelding 2025-06-23 om 17 20 59" src="https://github.com/user-attachments/assets/248203f4-a172-446d-935e-d2082dfc03e6" />
+
 
 De concerten zelf worden weergegeven in cards met data uit de Ticketmaster API. We hebben ervoor gekozen om per card alleen de belangrijkste info te tonen: afbeelding, titel, stad, datum en genre(s). Na een feedbackmoment bleek dat de datum niet zo handig werd weergegeven. Ik heb toen besloten om de datum bovenop de afbeelding te plaatsen. Hierdoor kwam er ook ruimte vrij om de locatie van het evenement toe te voegen op de card.
 
