@@ -221,6 +221,72 @@ Tess
 styling
 
 ## profile settings
-Lynn
+![Frame 1 (1)](https://github.com/user-attachments/assets/e84560ab-d809-44d3-bc01-7aef9c23bd50)
+
+Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. Dan komen instellingen over de content/mensen die je te zien krijgt binnen de app. Onderaan kun je uitloggen en staan de support instellingen zoals terms of service en community guidelines.
+Kort gezegd staan de instellingen gerangschikt van persoonlijk (bovenaan) naar globaal (onderaan).
+
+Dus, wat wil de gebruiker allemaal aan kunnen passen?
+1.⁠ ⁠Alle informatie die tijdens de onboarding is ingesteld
+2.⁠ ⁠Accountmanagement: aanpassen van email/telefoonnummer, gebruikersnaam en wachtwoord, geboortedatum, geslacht, provincie, bio, account verwijderen.
+3.⁠ ⁠Mijn concertvoorkeuren: genre’s, artiesten, sfeer, locatie/provincie.
+4.⁠ ⁠Mijn matchvoorkeuren: kies met welke leeftijdscategorieën, geslachten en provincies je gematched wil worden.
+5.⁠ ⁠Mijn chatvoorkeuren: geblokkeerde accounts.
+6.⁠ ⁠Notificaties: pas aan of je chatnotificaties en concertnotificaties van favoriete artiesten/genre’s/sfeer/locatie wil krijgen.
+7.⁠ ⁠Uitloggen
+8.⁠ ⁠(Support: help, about)
+
+
+Schetsen
+Toen zijn we eerste ideeën voor de mogelijke instellingenpagina lay-out gaan schetsen. Er is gekeken naar apps zoals Pinterest en Instagram ter inspiratie. Daarnaast hebben we rekening gehouden met de stijlgids door bijvoorbeeld ronde knoppen te gebruiken.
+
+![WhatsApp Image 2025-06-13 at 15 18 29](https://github.com/user-attachments/assets/46f95488-7989-469e-a8f1-956888c37dc4)
+![WhatsApp Image 2025-06-13 at 15 18 29 (1)](https://github.com/user-attachments/assets/23dd3bed-e1ed-4421-ba7d-53124373514d)
+
+
+Schermontwerpen
+Voordat er werd begonnen met coderen, hebben we de schetsen uitgewerkt tot ontwerpen in Figma op basis van het proces tot dan toe.
+
+![Frame 1 (2)](https://github.com/user-attachments/assets/3a213505-388d-4dbb-a6a7-1a87e727db5b)
+
+Code
+Er wordt gebruik gemaakt van Multer om de informatie uit het formulier op te halen.
+
+D.m.v. de uitleg op deze pagina (https://www.npmjs.com/package/multer) is Multer geïmplementeerd in de pagina. Eerst werd er gewerkt met een dummy user en een locale uploads folder, dit is later vervangen door de database.
+
+In de commits in branche Lynn is te zien hoe de pagina stukje voor stukje werkend is gemaakt, zodat de informatie wordt opgehaald uit de database en aangepast kan worden. Dit is gedaan op basis van de code die is geschreven op de registratiepagina. De gekozen instellingen worden vanuit het registreren opgeslagen in de database. Op de instellingenpagina wordt die informatie weergegeven, en via de bewerk knop wordt dit ontgrendeld en kan het bijgewerkt worden. Elk onderdeel is stukje voor stukje volledig werkend en gecommit voordat er aan de volgende werd begonnen en tussendoor zijn er steeds wat CSS changes gedaan. De overbodige CSS is er op het einde uitgehaald. De pagina is zo goed als af, het is  alleen niet gelukt om de uitlogknop helemaal werkend te maken. Voor nu leidt die terug naar de inlogpagina, zo is het idee in ieder geval helder.
+
+Hier volgt een toelichting van de belangrijkste code uit server.js.:
+⁠Uploadmap aanmaken
+const uploadDir = path.join(__dirname, 'uploads');
+if (!fs.existsSync(uploadDir)) {
+  fs.mkdirSync(uploadDir);
+}
+Controleert of de map uploads bestaat; zo niet, dan wordt deze aangemaakt. Dit is nodig voor het opslaan van geüploade bestanden (profielfoto’s). het voorkomt fouten bij het ontbreken van de map.
+
+⁠Gebruiker ophalen via sessie
+const userId = req.session.user && req.session.user.id;
+if (!userId) {
+  return res.redirect('/');
+}
+Haalt de ingelogde gebruikers-ID uit de sessie. Als de gebruiker niet is ingelogd (geen sessie) wordt de gebruiker doorgestuurd naar de homepage. Dit is een belangrijke stap voor de beveiliging.
+
+⁠Taalvoorkeur correct afhandelen
+let gekozenTaal = taal;
+if (taal === 'anders') {
+  gekozenTaal = req.body.taalAnders || null;
+}
+De taalkeuze wordt automatisch aangepast als de gebruiker de optie anders kiest. Er kan dan een taal in een tekstvak getypt worden die wordt opgeslagen.
+
+
+⁠Omgaan met één of meerdere genres
+genres: Array.isArray(genres) ? genres : [genres]
+Voorkomt fouten wanneer maar één genre is geselecteerd, want dan komt het als string binnen. Dit zorgt ervoor dat het altijd wordt omgezet naar een array.
+
+Afbeelding uploaden en pad opslaan
+if (req.file) {
+  updateData.imagePath = ⁠ /uploads/${req.file.filename} ⁠;
+}
+Controleert of een afbeelding is geüpload. Als dat klopt wordt het pad opgeslagen in de database, zodat deze later weer kan worden weergegegeven.
 
 
