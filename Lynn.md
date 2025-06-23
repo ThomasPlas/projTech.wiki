@@ -1,3 +1,5 @@
+Elke week start begint met de datum en een bulletpoint samenvatting, vervolgens ga ik daar dieper op in.
+
 # Week 1
 (14/04 - 20/04)
 ## Wat heb ik gedaan?
