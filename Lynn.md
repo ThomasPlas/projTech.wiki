@@ -192,6 +192,11 @@ Voordat ik begon met coderen, heb ik mijn schetsen uitgewerkt tot ontwerpen in F
 
 ![Frame 1 (2)](https://github.com/user-attachments/assets/3a213505-388d-4dbb-a6a7-1a87e727db5b)
 
+Hiernaast heb ik ook ontwerpen uitgewerkt voor de chat/community pagina.
+
+![Frame 2](https://github.com/user-attachments/assets/cfa0e299-1f59-45b8-984c-aa343788512f)
+
+
 Ik heb thuis verder gewerkt aan mijn ejs pagina. Het is veel code wat makkelijker leest in branche lynn -> commits -> invulvelden. Ik heb gewacht met dit committen en pullen van dev totdat ik weer les had met mijn groepje, omdat ik bang was dat ik iets kapot zou maken.
 
 # Week 7
