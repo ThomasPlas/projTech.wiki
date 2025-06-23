@@ -16,6 +16,7 @@ Ik heb naast de opdrachten uit de les ook geoefend op Codecademy met Javascript,
 - API Ticketmaster gevonden
 - Gekozen om een matching app voor concerten te maken
 - Job Stories opgesteld
+- Requirements List opgesteld
 - Figma gestart, gewerkt aan Stylesheet
 
 Deze week ben ik ingedeeld in een groepje met Thomas, Eyso, Juriën en Tessa. We hebben besproken wat iedereens teamrol zou worden. Thomas en Juriën gingen backend doen en Eyso, Tessa en ik frontend. Ik wilde er ook een stukje backend bij doen, omdat mij dat interessant en uitdagend leek. We hebben in die les ook gelijk bepaald wat we wilden gaan maken. We hadden 3 beginideeën: huisdier uitlaatservice, vind een reisbuddy en vind een concertbuddy. We hadden niet echt een voorkeur voor een specifiek idee, dus we hebben een keuze gemaakt door te kijken naar waar we de beste API bij konden vinden. Reisbuddy leek ons al snel te uitgebreid, omdat we dan te maken zouden krijgen met locaties verspreidt over de hele wereld. De uitlaatservice was lastig doordat we er niet echt een API bij konden vinden, dus dan zouden we zelf alle data moeten verzinnen. Ik zag een API van concerten/evenementen uit Ticketmaster voorbijkomen die goed te implementeren leek, dus uiteindelijk hebben we gekozen voor vind een concertbuddy.
@@ -30,6 +31,9 @@ Toen zijn we job stories op gaan zetten, ieder bedacht er 5. Ik heb deze in mijn
 3. Wanneer ik aangeef dat ik naar een concert wil, wil ik kunnen zien wie nog meer geïnteresseerd zijn, zodat ik met een groep kan gaan i.p.v. met z'n tweeën.
 4. Wanneer ik een match met iemand heb, wil ik deze zelf nog kunnen weigeren/accepteren voordat hij definitief wordt gemaakt, zodat ik geen contact leg met mensen waarmee ik dat niet wil.
 5. Wanneer ik bij iemand naar voren kom als een potentiële match, wil ik niet dat er allerlei gevoelige persoonsgegevens (woonplaats, exacte leeftijd, ect) bekend worden gemaakt maar wil ik dat deze in de achtergrond worden gebruikt om matches te vinden, zodat mijn gegevens veilig zijn tegen onbekenden.
+
+We hebben hierna een requirements list opgesteld op basis van alle job stories:
+
 
 Samen met Thomas heb ik de stijlgids gemaakt. We zijn begonnen door een moodboard te maken voor de look-and-feel van de app. Bij concerten hangt meestal een hele typerende samenstelling: je bevindt je in een donkere zaal waarbij de gekleurde verlichting grotendeels de sfeer bepaalt, samen met de staging props (en natuurlijk de muziek zelf). De verlichting is zo afgesteld, dat het de gevoelens die opkomen bij de bepaalde muziek verder versterkt. Ze werken samen om de juiste sfeer over te brengen op het publiek. Dit principe willen we doortrekken naar onze app. De gebruiker moet vanuit het ontwerp van de app al het gevoel krijgen dat de inhoud concerten betreft. Daarom hebben we gekeken naar de sfeerverlichting bij concerten en is dit grotendeels naar voren gekomen in het moodboard. Veelvoorkomende kleuren waren paars en blauw, dus hebben we deze als onze accentkleuren gekozen naast zwart, grijs en wit voor de achtergronden en tekst. Dit zorgt voor genoeg contrast voor de leesbaarheid en gebruiksvriendelijkheid van de app.
 
