@@ -5,6 +5,7 @@ Elke week start begint met de datum en een bulletpoint samenvatting, vervolgens 
 ## Wat heb ik gedaan?
 -	Klassikale les gevolgd
 -	Thuis in vrije tijd coderen geoefend op Codecademy
+
 Ik heb naast de opdrachten uit de les ook geoefend met Javascript op Codecademy, om zo weer alles naar boven te halen.
 
 
