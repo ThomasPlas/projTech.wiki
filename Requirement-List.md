@@ -8,7 +8,7 @@
 ## Concert Selecteren
 * Gebruikers kunnen een concert toevoegen aan hun favorieten.
 * Concerten moeten gemarkeerd kunnen worden met een "favorieten" knop.
-* Concerten kunnen worden bekeken op een favorietenpagina.
+* Concerten kunnen worden bekeken op het account van de gebruiker.
 
 ## Matchen
 * Gebruikers met dezelfde concertinteresses worden automatisch gematcht.
