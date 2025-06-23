@@ -6,7 +6,9 @@ Jurien
 backend
 
 Tess
+
 ![Login](https://github.com/user-attachments/assets/f5a0536b-b860-4cc0-9912-f03d315b5ee4)
+
 Dit is de eindversie van de login pagina. Zoals je hier ziet is de submit button ook consistent met de buttons op de registreer pagina. Je kan nu op een linkje klikken om te registreren en er is een button die je naar de homepagina leidt zonder te moeten registreren/inloggen. Deze button is iets anders dan de andere buttons omdat het een andere functie heeft, maar het wel duidelijk moet zijn dat het een actie is.
 
 ## registration
@@ -64,10 +66,12 @@ Ik heb ze daarnaast ook nog in checkboxes gezet zodat het mogelijk is om meerder
       });
 
 Tess
+
 ![Screenshot 2025-06-22 at 19 23 57 1](https://github.com/user-attachments/assets/02319db3-4757-4673-8172-2efdccdc5f09)
 ![Screenshot 2025-06-22 at 19 24 12 1](https://github.com/user-attachments/assets/50b057ff-d995-4ad3-99be-4af89dfad512)
 ![Screenshot 2025-06-22 at 19 24 30 1](https://github.com/user-attachments/assets/f0c69493-f8f7-4793-8f0a-c7dd2b654ea3)
 ![Screenshot 2025-06-22 at 19 24 54 1](https://github.com/user-attachments/assets/c21f8a40-8900-4645-8e34-d62f7c4f29c1)
+
 De registratie is opgesplitst in meerdere stappen om het proces overzichtelijker te maken voor de gebruiker. Dit was een bewuste keuze die we al vroeg in het proces hebben besproken. Op de eerste pagina vul je je persoonlijke gegevens in, en op de tweede je matchingvoorkeuren.
 
 De styling is ontworpen met toegankelijkheid en duidelijkheid in gedachten. Zo hebben we bewust gewerkt met twee verschillende kleuren knoppen: een voor "volgende" en "submit", en een andere voor "vorige", om het verschil in actie duidelijk te maken. Op basis van feedback hebben we ook de tekstkleur op de knoppen aangepast naar wit, omdat de eerdere kleur onvoldoende contrast bood.
