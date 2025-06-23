@@ -81,7 +81,7 @@ Na feedback hebben we de tekst in de invoervelden iets witter gemaakt, zodat dez
 De styling is opgezet door mij, en Juriën heeft meegeholpen bij de stap-voor-stap structuur nadat de styling afgerond was.
 
 
-## overview
+## Overview
 Thomas
 
 In onze app hebben we alleen maar Nederlandse concerten dus ik haal op deze manier ook alleen maar Nederlandse concerten binnen:
@@ -95,7 +95,7 @@ Ik wou graag dat de eerst volgende card steeds van de andere kant het scherm in 
 , Eyso
 styling
 
-## detail
+## Detail
 Thomas
 in de detail pagina hebben we de informatie neergezet vanuit de api waarbij wij het idee hadden om zoveel mogelijk relevante informatie over dit concert te tonen. Dit waren
 * een foto van het concert
@@ -106,7 +106,7 @@ in de detail pagina hebben we de informatie neergezet vanuit de api waarbij wij 
 * link naar de tickets
 * het genre van het concert
 
-wat we niet meenemen:
+Wat we niet meenemen:
 * de ticketmap van de sitplaatsen hadden we niet meegenomen want deze bevatte niet de info of plekken al waren uitverkocht
 * linkjes naar de verschillende social media van de artiesten
 * het land want alle concerten zijn uit nederland dus dit zou niet relevant zijn
@@ -134,14 +134,14 @@ app.get('/detail/:id', async (req, res) => {
 const eventId = req.params.id;
 Dit zorgt ervoor dat het id ook word ingeladen in de url en het tweede stuk code maakt een const aan warmee we op de pagina de relevante informatie opgehaald kan worden vanuit de api met de id van het specifieke concert.
 
-## matching/concertMatching
+## Matching/concertMatching
 De matching pagina is in twee delen opgedeelt een post en een get route waarbij we in de get route mensen ophalen waarmee je kan matchen en in de post routes naar de database sturen of je wel of niet wil matchen. 
 
 In de get route wil je alleen gebruikers tonen die binnen je eerder aangegeven voorkeuren valt. Dus we filteren op min/max leeftijd, genres, het gender waar je mee wil matchen en je voorkeur voor een gesproken taal. Als we alleen dit hadden gedaan had je dus ook mensen gekregen die misschien wel binnen jou voorkeuren valt maar val je ook binnen die van hun is dan de vraag. Hiervoor hebben we ook code toegevoegd om te kijken of naast binnen je eigen voorkeuren jij ook binnen die van hun valt.
 
 bij het matchen van gebruikers wouden wij eerst code gebruiken als groter dan >=, gelijk aan === etc. maar dit lukte niet. dit hebben wij aan chat gevraagd waarom niet en toen gaf hij ons aan dat mongodb eigen operatoren heeft zoals [$gte] wat eigenlijk hetzelfde is als >=. dus dit hebben wij verder gebruikt voor de matching van database gegevens. (https://www.mongodb.com/docs/manual/reference/operator/query/gte/#-gte)
 
-bij het matchen vallen de mensen in matches in 1 van 3 groepen: match, pendingMatch en noMatch. Dit doen we om er voor te zorgen dat je allen wederzijdse matches krijgt. We voegen de noMatch toe zodat je ook de mensen die je op afwijzen heb geswiped niet meer kan zien.
+Bij het matchen vallen de mensen in matches in 1 van 3 groepen: match, pendingMatch en noMatch. Dit doen we om er voor te zorgen dat je allen wederzijdse matches krijgt. We voegen de noMatch toe zodat je ook de mensen die je op afwijzen heb geswiped niet meer kan zien.
 
 Dat doen we met de volgende code:
 
@@ -195,7 +195,7 @@ if (hasMatchedMe) {
 
 hierna doe ik dan ook hetzelfde bij de targetUserId wat ikhier doe bij currentUserId
 
-## account/profile
+## Account/profile
 Op de pagina kijken wij of je bent ingelogd omdat je anders geen profiel zou kunnen zien. daarvoor heb ik deze code gebruikt:
 if (!userId || !ObjectId.isValid(userId)) {
   return res.redirect("/");
@@ -234,10 +234,12 @@ ik doe het zelfde bij het ophalen van de concerten waar je geen gaat.
 We gebruiken een kopie van deze code voor de profile pagina wat de pagina is van een van jou matches waar je meer info van hun kan vinden. we hebben hier wel de matches van deze gebruiker weg gehaald want wij vonden het niet netjes om de matches van iemand anders te laten zien dit kan als prive worden beschouwd door een gebruiker.
 
 Tess
+
 ![Screenshot 2025-06-23 at 12 20 16 1](https://github.com/user-attachments/assets/0cff86c4-ed9b-451c-b15b-c5b5a721a89a)
 ![Screenshot 2025-06-22 at 19 20 49 1](https://github.com/user-attachments/assets/4c6cb11d-c991-451b-9180-35d9807a30e8)
 ![Screenshot 2025-06-22 at 19 21 12 1](https://github.com/user-attachments/assets/d8ec8297-a42a-4a78-b081-16de5e71c71b)
 ![Screenshot 2025-06-22 at 19 21 37 1](https://github.com/user-attachments/assets/667957ec-3fd4-4c26-a329-91d5167aa72f)
+
 De accountpagina toont de persoonlijke informatie van de gebruiker op een overzichtelijke en consistente manier. Bovenaan zie je de profielfoto en naam. De locatie-informatie (regio) is vervangen door de datum waarop iemand zich heeft geregistreerd. Dit zie je als "Buddy sinds".
 
 De favoriete genres worden weergegeven met een nummer erboven, als een soort persoonlijke toplijst. Deze volgorde is willekeurig, maar de genummerde stijl geeft het een speels en persoonlijk karakter. Dit is net als de matches, favorieten en events waar je naartoe gaat, horizontaal scrollbaar. Hierdoor blijft de pagina overzichtelijk en wordt verticale scroll vermeden zodat de pagina niet zo lang wordt.
@@ -249,7 +251,7 @@ De weergegeven evenementen (favorieten en "ik ga naar") zijn in dezelfde stijl a
 Onderaan staat een link naar de profielinstellingen. Deze is bewust niet vormgegeven als opvallende knop, omdat het een secundaire actie is, de focus moet liggen op de matches en events als hoofdonderdelen van de pagina.
 
 
-## profile settings
+## Profile settings
 Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. Dan komen instellingen over de content/mensen die je te zien krijgt binnen de app. Onderaan kun je uitloggen en staan de support instellingen zoals terms of service en community guidelines.
 Kort gezegd staan de instellingen gerangschikt van persoonlijk (bovenaan) naar globaal (onderaan).
 
