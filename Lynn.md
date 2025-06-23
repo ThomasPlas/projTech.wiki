@@ -1,4 +1,4 @@
-Elke week begint met het datumbereik en een bulletpoint samenvatting, vervolgens ga ik dieper in op de genoemde punten.
+Elke week begint met het datumbereik en een bulletpoint samenvatting, vervolgens ga ik dieper in op de genoemde punten. Soms verwijs ik naar code die te vinden is in mijn commits in branche lynn. Die is daar makkelijker te lezen.
 
 # Week 1
 (14/04 - 20/04)
