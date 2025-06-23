@@ -40,37 +40,31 @@ Ik heb deze week met Eyso en Tessa gekeken naar welke pagina's er nodig zijn en 
 <img width="247" alt="paginaverdeling" src="https://github.com/user-attachments/assets/0f3b940d-68fe-4315-a79a-68c9fbacdc0f" />
 
 
+Toen ben ik mijn eerste ideeën voor de mogelijke instellingenpagina lay-out gaan schetsen.
 
 ![WhatsApp Image 2025-06-13 at 15 18 29](https://github.com/user-attachments/assets/46f95488-7989-469e-a8f1-956888c37dc4)
 ![WhatsApp Image 2025-06-13 at 15 18 29 (1)](https://github.com/user-attachments/assets/23dd3bed-e1ed-4421-ba7d-53124373514d)
-
 
 
 # Week 4
 (12/05 - 18/05)
 ## Wat heb ik gedaan?
 - Coderen van de pagina’s verdeeld
-- Begonnen met het ontwerpen van de instellingenpagina
+- Begonnen met onderzoek doen waaruit ik de instellingenpagina kan onderbouwen
 - Best practices voor het maken van een instellingenpagina opgezocht
 
-### Ontwerp instellingenpagina
-
 Om een duidelijk beeld te krijgen van wat er allemaal op de pagina moet komen ben ik begonnen met het vaststellen van de gebruikersbelangen. Wat wil de gebruiker allemaal aan kunnen passen?
--	Alle informatie die tijdens de onboarding is ingesteld
--	Accountmanagement: aanpassen van email/telefoonnummer, gebruikersnaam en wachtwoord, geboortedatum, geslacht, provincie, bio, account verwijderen.
--	Mijn concertvoorkeuren: genre’s, artiesten, sfeer, locatie/provincie.
--	Mijn matchvoorkeuren: kies met welke leeftijdscategorieën, geslachten en provincies je gematched wil worden.
--	Mijn chatvoorkeuren: geblokkeerde accounts.
--	Notificaties: pas aan of je chatnotificaties en concertnotificaties van favoriete artiesten/genre’s/sfeer/locatie wil krijgen.
--	Uitloggen
--	(Support: help, about)
+1. Alle informatie die tijdens de onboarding is ingesteld
+2. Accountmanagement: aanpassen van email/telefoonnummer, gebruikersnaam en wachtwoord, geboortedatum, geslacht, provincie, bio, account verwijderen.
+3. Mijn concertvoorkeuren: genre’s, artiesten, sfeer, locatie/provincie.
+4. Mijn matchvoorkeuren: kies met welke leeftijdscategorieën, geslachten en provincies je gematched wil worden.
+5. Mijn chatvoorkeuren: geblokkeerde accounts.
+6. Notificaties: pas aan of je chatnotificaties en concertnotificaties van favoriete artiesten/genre’s/sfeer/locatie wil krijgen.
+7. Uitloggen
+8. (Support: help, about)
 
-Toevoeging n.a.v. de feedback op 16/05: Als we een demo account gaan implementeren dan is hiervoor uiteraard geen sprake van instellingen die aan een account zijn gekoppeld, dus dan kunnen we de pagina ‘vergrendelen’ met een call-to-action die aanroept om een account aan te maken.
-
-### Feedback (16/05)
-
-Meteen een account moeten maken voordat je een app kan gebruiken kan voor sommige gebruikers een reden zijn om de app gelijk te verwijderen. Daarom is het een goed idee om sommige functionaliteiten toegankelijk te maken d.m.v. een demo account. Zo vergroot je de kans dat een gebruiker benieuwd wordt naar de volledige app en een account aanmaakt.
-Maak gebruik van templating voor de terugkomende onderdelen op de website.
+De feedbacksessie op 16/05:
+Meteen een account moeten maken voordat je een app kan gebruiken kan voor sommige gebruikers een reden zijn om de app gelijk te verwijderen. Daarom is het een goed idee om sommige functionaliteiten toegankelijk te maken d.m.v. een demo account. Zo vergroot je de kans dat een gebruiker benieuwd wordt naar de volledige app en een account aanmaakt. Maak gebruik van templating voor de terugkomende onderdelen op de website. Het was goed dat ik eerst ben begonnen met onderzoek doen, zodat ik mijn ontwerp kan onderbouwen. Hier ga ik mee verder.
 
 
 # Week 5
@@ -90,13 +84,11 @@ Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan 
 
 # Week 6
 (26/05-01/06)
-- eindoplevering special
+- eindoplevering special, dus iets minder tijd gehad voor dit project
 
 # Week 7
 (02/06-08/06)
-
-
-# Tussentijdse reflectie
+- tussentijdse reflectie
 
 STARR
 
@@ -113,3 +105,4 @@ STARR
 # Week 10
 (23/06-29/06)
 - eindoplevering
+- eindreflectie
