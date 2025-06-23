@@ -25,8 +25,7 @@ De doelgroep: Onze doelgroep bestaat uit jongeren tussen de 18 en 30 jaar die so
 
 Samen met Thomas heb ik de stijlgids gemaakt. We zijn begonnen door een moodboard te maken voor de look-and-feel van de app. Bij concerten hangt meestal een hele typerende samenstelling: je bevindt je in een donkere zaal waarbij de gekleurde verlichting grotendeels de sfeer bepaalt, samen met de staging props (en natuurlijk de muziek zelf). De verlichting is zo afgesteld, dat het de gevoelens die opkomen bij de bepaalde muziek verder versterkt. Ze werken samen om de juiste sfeer over te brengen op het publiek. Dit principe willen we doortrekken naar onze app. De gebruiker moet vanuit het ontwerp van de app al het gevoel krijgen dat de inhoud concerten betreft. Daarom hebben we gekeken naar de sfeerverlichting bij concerten en is dit grotendeels naar voren gekomen in het moodboard. Veelvoorkomende kleuren waren paars en blauw, dus hebben we deze als onze accentkleuren gekozen naast zwart, grijs en wit voor de achtergronden en tekst. Dit zorgt voor genoeg contrast voor de leesbaarheid en gebruiksvriendelijkheid van de app.
 
-![Frame 1](https://github.com/user-attachments/assets/6e5e9914-faf5-429a-81a8-a96182574011)
-
+![Frame 13 (1)](https://github.com/user-attachments/assets/add218b1-1485-456e-b9d6-c64758010649)
 
 
 # Week 3
