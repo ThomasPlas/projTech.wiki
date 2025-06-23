@@ -233,7 +233,7 @@ Ik heb verder gewerkt aan mijn pagina tot de commit van 13 juni, deze heet 'waar
 - Deel voor deel gewerkt aan de pagina
 - Compleet werkend gemaakt
 
-In mijn commits van deze week is te zien hoe ik stukje voor stukje de pagina werkend heb gemaakt, zodat de informatie wordt opgehaald uit de database en aangepast kan worden. Ik heb dit gedaan op basis van de code die is geschreven op de registratiepagina. De gekozen instellingen worden vanuit die pagina opgeslagen in de database. Op de instellingenpagina wordt die informatie weergegeven, en via de bewerk knop wordt dit ontgrendeld en kan het bijgewerkt worden. De pagina is zo goed als af, het is mij alleen niet gelukt om de uitlogknop helemaal werkend te maken. Ik heb het voor nu terug laten leiden naar de inlogpagina, zo is het idee in ieder geval helder.
+In mijn commits van deze week is te zien hoe ik stukje voor stukje de pagina werkend heb gemaakt, zodat de informatie wordt opgehaald uit de database en aangepast kan worden. Ik heb dit gedaan op basis van de code die is geschreven op de registratiepagina. De gekozen instellingen worden vanuit het registreren opgeslagen in de database. Op de instellingenpagina wordt die informatie weergegeven, en via de bewerk knop wordt dit ontgrendeld en kan het bijgewerkt worden. Ik heb steeds elk onderdeel volledig werkend gemaakt en gecommit voordat ik aan de volgende begon en ik heb steeds wat CSS changes tussendoor gedaan. Ook heb ik de overbodige CSS die ik er nog had staan, weggehaald. De pagina is zo goed als af, het is mij alleen niet gelukt om de uitlogknop helemaal werkend te maken. Ik heb het voor nu terug laten leiden naar de inlogpagina, zo is het idee in ieder geval helder.
 
 
 # Week 10
