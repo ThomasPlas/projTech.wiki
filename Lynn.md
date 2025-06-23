@@ -185,13 +185,19 @@ Duidelijker te zien in branche lynn -> commits -> multer form (19 mei).
 # Week 6
 (26/05-01/06)
 - Ziek en geen les, thuis gewerkt
+- Ontwerp uitgewerkt in Figma
 - Eindoplevering special, dus iets minder tijd gehad voor dit project
+
+Voordat ik begon met coderen, heb ik mijn schetsen uitgewerkt tot ontwerpen in Figma op basis van het proces tot nu toe.
+
+![Frame 1 (2)](https://github.com/user-attachments/assets/3a213505-388d-4dbb-a6a7-1a87e727db5b)
 
 Ik heb thuis verder gewerkt aan mijn ejs pagina. Het is veel code wat makkelijker leest in branche lynn -> commits -> invulvelden. Ik heb gewacht met dit committen en pullen van dev totdat ik weer les had met mijn groepje, omdat ik bang was dat ik iets kapot zou maken.
 
 # Week 7
 (02/06-08/06)
 - Verder gewerkt aan pagina
+- Ontwerp uitgewerkt in Figma
 - Tussentijdse reflectie
 
 Ik heb deze week verder gewerkt aan mijn pagina en meerdere pushes en pulls gedaan. Ik heb hiërarchie toegevoegd in mijn HTML ter verduidelijking van de onderdelen op de pagina. Ook ben ik begonnen met de CSS op de pagina. Dit is allemaal te zien in de commits op branche lynn in de periode 02/06-05/06.
