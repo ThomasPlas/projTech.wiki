@@ -221,8 +221,6 @@ Tess
 styling
 
 ## profile settings
-![Frame 1 (1)](https://github.com/user-attachments/assets/e84560ab-d809-44d3-bc01-7aef9c23bd50)
-
 Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. Dan komen instellingen over de content/mensen die je te zien krijgt binnen de app. Onderaan kun je uitloggen en staan de support instellingen zoals terms of service en community guidelines.
 Kort gezegd staan de instellingen gerangschikt van persoonlijk (bovenaan) naar globaal (onderaan).
 
@@ -239,10 +237,6 @@ Dus, wat wil de gebruiker allemaal aan kunnen passen?
 
 Schetsen
 Toen zijn we eerste ideeën voor de mogelijke instellingenpagina lay-out gaan schetsen. Er is gekeken naar apps zoals Pinterest en Instagram ter inspiratie. Daarnaast hebben we rekening gehouden met de stijlgids door bijvoorbeeld ronde knoppen te gebruiken.
-
-![WhatsApp Image 2025-06-13 at 15 18 29](https://github.com/user-attachments/assets/46f95488-7989-469e-a8f1-956888c37dc4)
-![WhatsApp Image 2025-06-13 at 15 18 29 (1)](https://github.com/user-attachments/assets/23dd3bed-e1ed-4421-ba7d-53124373514d)
-
 
 Schermontwerpen
 Voordat er werd begonnen met coderen, hebben we de schetsen uitgewerkt tot ontwerpen in Figma op basis van het proces tot dan toe.
