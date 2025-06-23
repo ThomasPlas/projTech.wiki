@@ -101,23 +101,19 @@ const initialQuery = {
 
 ## Week 9
 
-Ik heb de loginpagina uitgebreid. Er is nu een optie om je wachtwoord zichtbaar te maken. Daarnaast zijn de opties toegevoegd om een nieuw account aan te maken of verder te gaan als gastgebruiker.
+Ik heb de loginpagina uitgebreid. Er is nu een optie om je wachtwoord zichtbaar te maken. Daarnaast zijn de opties toegevoegd om een nieuw account aan te maken of verder te gaan als gastgebruiker. Ook zijn er pop-ups toegevoegd voor matches en zijn de profielen van gematchte gebruikers publiek zichtbaar gemaakt. Op de vrijdag zijn Thomas en ik ongeveer de hele vrijdag bezig geweest om alle code van idereen samen te voegen. Niet iedereen was blijkbaar up to date waardoor na het samenvoegen code weer weg was en delen van de app niet werkte.
 
-**Techniek:** Verbeterde sessiebeheer, foutafhandeling en validatie tijdens het inloggen.
+```js
+ // Popup logica
+let match = null;
+if (req.query.matchId) {
+    match = await db.collection('users').findOne({ _id: new ObjectId(req.query.matchId) });
+}
+```
 
 ---
 
 ## Week 10
 
-De laatste week stond in het teken van afronding en finetuning. Alle variabele- en klassenamen zijn omgezet naar camelCase en Engels voor meer consistentie in het project. Daarnaast is de profielinstellingenpagina verbeterd, waarbij alle velden nu in één keer bewerkbaar zijn via een knop. Ook zijn er pop-ups toegevoegd voor matches en zijn de profielen van gematchte gebruikers publiek zichtbaar gemaakt. Tot slot is er veel aandacht besteed aan foutafhandeling en gebruiksvriendelijkheid.
-
-**Voorbeeldcode voor bewerkbare profielen:**
-
-```js
-function enableEditing() {
-    const fields = document.querySelectorAll('input, select, textarea, button');
-    fields.forEach(field => field.disabled = false);
-    document.body.classList.add('editingEnabled');
-}
-```
+De laatste week stond in het teken van afronding en finetuning. Alle variabele- en klassenamen zijn omgezet naar camelCase en Engels voor meer consistentie in het project. Deze standaarden hebben we in het begin van het project met elkaar afgesproken alleen is het niet iedereen gelukt om zich daar aan te houden. Het heeft Thomas en mij ruim een halve dag gekost om dit over het hele project recht te trekken.
 
