@@ -106,7 +106,7 @@ Meteen een account moeten maken voordat je een app kan gebruiken kan voor sommig
 # Week 5
 (19/05 - 25/05)
 ## Wat heb ik gedaan?
--	Multer op de profileSettings page en (nog niet gekoppeld aan MongoDB)
+- Multer op de profileSettings page en (nog niet gekoppeld aan MongoDB)
 
 Ik heb ervoor gekozen om aan de slag te gaan met Multer, omdat ik dat nodig heb op mijn pagina om form data op te halen en aan te passen.
 
@@ -180,34 +180,60 @@ app.post('/profile-settings', upload.single('profilePic'), (req, res) => {
   console.log(`Server running at http://localhost:${port}`);
 });`
 
+Duidelijker te zien in branche lynn -> commits -> multer form (19 mei).
+
 # Week 6
 (26/05-01/06)
-- eindoplevering special, dus iets minder tijd gehad voor dit project
+- Ziek en geen les, thuis gewerkt
+- Eindoplevering special, dus iets minder tijd gehad voor dit project
+
+Ik heb thuis verder gewerkt aan mijn ejs pagina. Het is veel code wat makkelijker leest in branche lynn -> commits -> invulvelden. Ik heb gewacht met dit committen en pullen van dev totdat ik weer les had met mijn groepje, omdat ik bang was dat ik iets kapot zou maken.
 
 # Week 7
 (02/06-08/06)
-- tussentijdse reflectie
+- Verder gewerkt aan pagina
+- Tussentijdse reflectie
+
+Ik heb deze week verder gewerkt aan mijn pagina en meerdere pushes en pulls gedaan. Ik heb hiërarchie toegevoegd in mijn HTML ter verduidelijking van de onderdelen op de pagina. Ook ben ik begonnen met de CSS op de pagina. Dit is allemaal te zien in de commits op branche lynn in de periode 02/06-05/06.
 
 Ik heb een tussentijdse STARR reflectie gedaan:
+
 _Situatie_
+
 Ik ben bezig met het maken van een matchingsapp m.b.t. concerten samen met mijn groepje. De bedoeling is dat gebruikers met elkaar kunnen matchen op basis van hun concert- en matchingsvoorkeuren. We hebben hier +/- 8 weken de tijd voor naast de eerste twee lesweken.
+
 _Taak_
+
 Ik ben een van de frontenders in mijn groepje. Mijn rol is het ontwerpen en stylen van de instellingenpagina, maar ik probeer hier ook voor zover mogelijk de backend bij te maken. Ik heb ook een ontwerp gemaakt voor de chatpagina, maar het is niet aan mij om die verder uit te werken.
+
 _Actie_
+
 Ik ben begonnen door onderzoek te doen naar hoe je een gebruiksvriendelijke instellingenpagina ontwerpt. Vervolgens ben ik gaan schetsen en heb ik die schetsen uitgewerkt tot schermontwerpen in Figma. Deze heb ik gekleurd volgens de stijlgids die ik samen met Thomas heb gemaakt. Ik vond dit fijn om te doen, zodat ik al een visueel voorbeeld had wat ik na kon gaan maken. Toen ben ik de pagina gaan coderen. Ik wilde eerst zorgen dat alles functioneel was voordat ik het ging stylen, maar ik kwam er al snel achter dat ik daar wat meer hulp bij nodig had. Dus toen ben ik verder gaan werken aan de styling, wachtend op een goed moment om met de anderen te gaan zitten om het functioneel te maken. 
+
 _Resultaat_
+
 Nu ben ik bijna klaar met de styling en heb ik een moment gepland met de anderen om alles functioneel te maken. Ik vind backend heel ingewikkeld, maar vind het wel interessant en ik wilde er graag over gaan leren. Naar mijn mening is dat ook gelukt, ik ben heel blij met de voortgang die ik heb geboekt binnen 10 weken. Ik heb van Juriën en Thomas veel geleerd over backend en hoe je het beste een project zoals dit opzet.
+
 _Reflectie_
+
 Ik heb gedurende dit project enorme stappen gemaakt m.b.t. coderen. Ik had al wel met HTML, CSS en Javascript gewerkt, maar nog nooit op dit niveau. Ik vind de samenwerking in het groepje heel fijn gaan, iedereen staat open voor hulp en wilt ook graag de anderen helpen met ieders kennis. Ik ben van plan om ergens in de laatste weken een feedbackmoment in te plannen met mijn groepje, om te bespreken hoe we de samenwerking vonden gaan. Ten slotte doe ik nog een volledige eindreflectie.
 
 
 # Week 8
 (09/06-15/06)
-- in het weekend niet zo veel kunnen doen door mijn verjaardag
+- Druk geweest door mijn verjaardag
+- Bezig geweest met het maken van Design Rationale 0.5
+- Verder gewerkt aan pagina
+
+Ik heb verder gewerkt aan mijn pagina tot de commit van 13 juni, deze heet 'waar ik ben voor design rationale 0.5'. Daarna ben ik de Design Rationale 0.5 gaan opstellen en heb ik die ingeleverd. In het weekend heb ik niet zo veel meer kunnen doen door mijn verjaardag.
 
 
 # Week 9
 (16/06-22/06)
+- Deel voor deel gewerkt aan de pagina
+- Compleet werkend gemaakt
+
+In mijn commits van deze week is te zien hoe ik stukje voor stukje de pagina werkend heb gemaakt, zodat de informatie wordt opgehaald uit de database en aangepast kan worden. Ik heb dit gedaan op basis van de code die is geschreven op de registratiepagina. De gekozen instellingen worden vanuit die pagina opgeslagen in de database. Op de instellingenpagina wordt die informatie weergegeven, en via de bewerk knop wordt dit ontgrendeld en kan het bijgewerkt worden. De pagina is zo goed als af, het is mij alleen niet gelukt om de uitlogknop helemaal werkend te maken. Ik heb het voor nu terug laten leiden naar de inlogpagina, zo is het idee in ieder geval helder.
 
 
 # Week 10
