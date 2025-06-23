@@ -307,3 +307,25 @@ Controleert of een afbeelding is geüpload. Als dat klopt wordt het pad opgeslag
 (23/06-29/06)
 - eindoplevering
 - eindreflectie
+
+Eindreflectie op teamrol volgens de STARR-methode:
+
+_Situatie_
+
+Ik heb 10 weken gewerkt aan een matchingsapp m.b.t. concerten samen met mijn groepje. Concertbuddy is een platform waarop gebruikers met elkaar kunnen matchen om samen naar een concert te gaan. 
+
+_Taak_
+
+Ik ben een van de frontenders in mijn groepje, maar ik heb ook de backend van mijn pagina gemaakt. Mijn rol was het volledige ontwerp en coderen van de instellingenpagina. Ik heb ook een ontwerp gemaakt voor de chatpagina, maar het was niet aan mij om die verder uit te werken.
+
+_Actie_
+
+Ik heb onderzoek gedaan, geschetst, schermontwerpen uitgewerkt in Figma volgens de stijlgids en met de ontwerpen als richtlijn de pagina gecodeerd. Ik vond dit fijn om te doen, zodat ik al een visueel voorbeeld had wat ik na kon gaan maken. Ik wilde eerst zorgen dat alles functioneel was voordat ik het ging stylen, maar ik kwam er al snel achter dat ik daar wat meer hulp bij nodig had. Dus toen ben ik verder gaan werken aan de styling, wachtend op een goed moment om met de anderen te gaan zitten om het functioneel te maken. Nadat Thomas en Juriën mij hadden geholpen met de foutmeldingen waar ik op vastliep, ben ik verder gegaan met het functioneel maken van de pagina. Bijna alles is me uiteindelijk gelukt, ik kwam alleen niet meer uit de uitlogknop. Ik heb die laten terugkeren naar de login pagina zodat visueel wel duidelijk is wat de bedoeling was.
+
+_Resultaat_
+
+De pagina is af en helemaal werkend. Ik ben heel erg blij met het resultaat, als je mij aan het begin van dit project had verteld dat ik dit nu zou kunnen had ik het niet geloofd. Ik heb heel veel geleerd over het maken van een webapplicatie. Ik ben trots op het eindresultaat en ik ben heel blij met de voortgang die ik heb geboekt binnen 10 weken. Ik heb van Juriën en Thomas veel geleerd over backend en hoe je het beste een project zoals dit opzet.
+
+_Reflectie_
+
+Ik heb gedurende dit project enorme stappen gemaakt m.b.t. coderen. Ik had al wel met HTML, CSS en Javascript gewerkt, maar nog nooit op dit niveau. De samenwerking ging heel fijn, we schoten elkaar te hulp en communiceerden duidelijk welke afspraken en verwachtingen we met elkaar hadden gesteld. Ik heb veel geleerd van de werkwijze van de anderen. Ik neem de duidelijke opzet van dit project en de nieuwe kennis die ik heb geleerd mee naar volgende projecten, zodat ik die daar ook kan gebruiken.
