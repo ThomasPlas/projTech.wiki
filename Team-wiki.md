@@ -3,15 +3,27 @@ Welcome to the projTech wiki!
 # In de Team Wiki leggen we elke functie/pagina uit:
 ## index/login
 Jurien
-backend
+Voor mijn onderdeel heb ik me beziggehouden met het maken van de loginfunctionaliteit. Wanneer een gebruiker probeert in te loggen, wordt er eerst gecontroleerd of het ingevoerde e-mailadres en wachtwoord overeenkomen met een bestaand account in de database. Als dit niet het geval is, krijgt de gebruiker een foutmelding te zien. Bestaat het account wel, dan wordt er een sessie gestart waardoor de gebruiker als ingelogd wordt beschouwd. Deze sessie zorgt ervoor dat de gebruiker toegang krijgt tot beschermde pagina’s binnen de website.
 
-Tess
-
-![Login](https://github.com/user-attachments/assets/f5a0536b-b860-4cc0-9912-f03d315b5ee4)
-
-Dit is de eindversie van de login pagina. Zoals je hier ziet is de submit button ook consistent met de buttons op de registreer pagina. Je kan nu op een linkje klikken om te registreren en er is een button die je naar de homepagina leidt zonder te moeten registreren/inloggen. Deze button is iets anders dan de andere buttons omdat het een andere functie heeft, maar het wel duidelijk moet zijn dat het een actie is.
+// Middleware for session management
+app.use(
+  session({
+    secret: process.env.SESSION_SECRET,
+    resave: false,
+    saveUninitialized: false,
+    cookie: {
+      secure: process.env.NODE_ENV === "production", 
+      // Use secure cookies in production
+      httpOnly: true,
+      // Prevent client-side JavaScript from accessing cookies
+      maxAge: 1000 * 60 * 60 * 2,
+      // Session expires after 2 hours
+    },
+  })
+);
 
 ## Registration
+Thomas
 We hadden eerst de registratie en login pagina op 1 staan meer omdat we dan makkelijk konden checken of de functies werkte. Later hebben we de registratie onderdelen naar de registration pagina gezet en hierbij hebben wij meer filters toegevoegd.
 
 We willen de registratie veel informatie ophalen van de gebruiker maar het moet niet te lang worden qua vragen want we willen niet dat de gebruiker geen account aanmaakt omdat het te veel stappen heeft.
@@ -26,12 +38,62 @@ Onze afwegingen voor de informatie die wij binnenhalen:
 * * taal 
 * * gender 
 
-
-
-Jurien:
+Jurien
 Password hashing
-Afbeelding via multer
+Bij het registreren van een account wordt het ingevoerde wachtwoord niet direct in de database opgeslagen. In plaats daarvan wordt het wachtwoord eerst gehashed met behulp van een veilige hashingfunctie. Dit verhoogt de veiligheid van de applicatie aanzienlijk. Wanneer een gebruiker later probeert in te loggen, wordt het ingevoerde wachtwoord opnieuw gehashed en vergeleken met de gehashte versie in de database. Alleen als deze overeenkomen, wordt de gebruiker ingelogd. Hierdoor is het vrijwel onmogelijk voor kwaadwillenden om wachtwoorden direct uit de database te achterhalen, zelfs als ze toegang zouden krijgen.
 
+// Password hashing and salting with bcrypt
+async function hashData(data){
+  try {
+    const salt = await bcrypt.genSalt(10)
+    const hashedData = await bcrypt.hash(data, salt)
+    return hashedData
+  }
+  catch(error) {
+    console.log("Error hashing password: ", error)
+  }
+}
+
+// Compare given and stored data
+async function compareData(plainTextData, hashedData) {
+  try {
+      // Compare the plain text data with the hashed data
+      const match = await bcrypt.compare(plainTextData, hashedData);
+      return match;
+  } catch (error) {
+      console.error('Error comparing data:', error);
+      throw error;
+  }
+}
+
+Afbeelding via multer
+Ik ben begonnen met het bouwen van de pagina voor het aanmaken van een account. Het versturen van gegevens naar de database werkte uiteindelijk goed, mede dankzij hulp van Berry Mulder tijdens de les. Dankzij hem is het nu ook gelukt om geüploade foto's op de server op te slaan, terwijl de URL van de afbeelding in de database wordt bewaard.
+
+Het opslaan van bestanden zoals foto's in de database zelf is niet efficiënt, omdat databases hier niet voor zijn gemaakt. Een link naar een bestand is daarentegen licht en ideaal. De bestanden worden opgeslagen in een aparte map op de server, genaamd uploads.
+
+Voor het uploaden heb ik gebruikgemaakt van de npm-package Multer. Deze tool zorgt ervoor dat de naam van het bestand automatisch wordt vervangen door een unieke code. Zo voorkom je dat bestanden met dezelfde naam elkaar overschrijven.
+
+Een klein probleem waar we tegenaan liepen, was het behouden van de originele extensie van het bestand. Dit is belangrijk, omdat je wilt dat een .jpg ook daadwerkelijk als .jpg op de server blijft bestaan. Dit probleem is opgelost met behulp van de configuratiemogelijkheden van Multer.
+
+Hoewel Multer in principe met allerlei soorten bestanden kan omgaan, is het in dit geval belangrijk om alleen afbeeldingsbestanden toe te staan. Dit wordt niet in Multer zelf geregeld, maar via het formulier op de website. Hier heb ik een limiet toegevoegd op toegestane bestandstypen, zoals .jpg, .jpeg en .png.
+
+// Configure multer storage
+const storage = multer.diskStorage({
+    destination: function (req, file, cb) {
+        cb(null, 'uploads/')
+    },
+    filename: function (req, file, cb) {
+        // Create filename with original extension
+        const uniqueSuffix = Date.now() + '-' + Math.round(Math.random() * 1E9)
+        cb(null, uniqueSuffix + path.extname(file.originalname))
+    }
+})
+
+const upload = multer({ storage: storage })
+
+![Login](https://github.com/user-attachments/assets/f5a0536b-b860-4cc0-9912-f03d315b5ee4)
+
+Dit is de eindversie van de login pagina. Zoals je hier ziet is de submit button ook consistent met de buttons op de registreer pagina. Je kan nu op een linkje klikken om te registreren en er is een button die je naar de homepagina leidt zonder te moeten registreren/inloggen. Deze button is iets anders dan de andere buttons omdat het een andere functie heeft, maar het wel duidelijk moet zijn dat het een actie is.
 
 Thomas
 ik heb labels gemaakt met een input waarin een name staat van het onderdeel waar het over gaat en een value per input zodat ik dit kan opsturen naar de database. dus als de name taal is en de gekozen value is Nederlands word aan de database bij de preferences taal: Nederlands opgeslagen. 
@@ -83,17 +145,23 @@ De styling is opgezet door mij, en Juriën heeft meegeholpen bij de stap-voor-st
 
 ## Overview
 Thomas
-
 In onze app hebben we alleen maar Nederlandse concerten dus ik haal op deze manier ook alleen maar Nederlandse concerten binnen:
 const urlEvents = `${process.env.API_URL}?countryCode=NL&segmentName=Music&size=100&apikey=${process.env.API_KEY}`;
-
 
 Thomas styling:
 We hebben voor de concert cards een animatie gemaakt met hoe ze in het beeld komen als je scrolled hierbij heb ik alleen css gebruikt en geen javascript:https://codepen.io/ThomasPlas/pen/RNNzPaK 
 Ik wou graag dat de eerst volgende card steeds van de andere kant het scherm in zou komen. Hiervoor heb in odd en even child's gebruikt. Voor de animatie heb ik de animation timeline view gebruikt zodat het zich afspeelt in het zichtbare scherm en deze heb ik een start en eind afstand hierbinnen gegeven dat de animatie ook niet meteen start als het in beeld komt maar als hij onder in het scherm binnenkomt zodat dit de gebruiker niet te veel van de andere content afleid.
 
-, Eyso
-styling
+Eyso styling:
+Op basis van die wireframes ben ik gestart met de overzichtspagina. Hier heb ik de zoekbalk, filterknop en sorteerknop toegevoegd. Deze onderdelen moesten uiteindelijk allemaal functioneel worden.
+
+Tijdens het bouwen ontstond er nog wat discussie over waar de sorteerfunctie het beste geplaatst kon worden en welke opties relevant waren voor onze gebruikers. Uiteindelijk hebben we gekozen voor sorteren op alfabet en datum. De sorteerfunctie hebben we als losse knop op de pagina geplaatst (en dus niet in het pop-up filtermenu), omdat dit duidelijker en sneller te vinden is voor de gebruiker. Ook zorgt het visueel voor meer balans op de pagina.
+
+De filterknop is vormgegeven in een opvallende kleur, omdat we deze als belangrijkste actie op de pagina zien. De sorteerknop heeft een neutralere stijl. Beide knoppen blijven zichtbaar wanneer je door de concerten scrollt, zodat je altijd makkelijk kunt filteren of sorteren.
+
+De concerten zelf worden weergegeven in cards met data uit de Ticketmaster API. We hebben ervoor gekozen om per card alleen de belangrijkste info te tonen: afbeelding, titel, stad, datum en genre(s). Na een feedbackmoment bleek dat de datum niet zo handig werd weergegeven. Ik heb toen besloten om de datum bovenop de afbeelding te plaatsen. Hierdoor kwam er ook ruimte vrij om de locatie van het evenement toe te voegen op de card.
+
+De teksten op de cards gebruiken afwisselend wit en paars om ze goed van elkaar te onderscheiden. Genres staan aan de rechterkant van de card voor wat extra symmetrie. Ook heb ik verschillende achtergrondkleuren gekozen voor genre en subgenre, zodat het verschil daartussen duidelijk is.
 
 ## Detail
 Thomas
@@ -112,8 +180,15 @@ Wat we niet meenemen:
 * het land want alle concerten zijn uit nederland dus dit zou niet relevant zijn
 
 Eyso is hierna deze pagina gaan stylen
-voor de styling: Eyso styling
+Op de detailpagina was er meer ruimte voor extra informatie, zoals de begintijd van het concert. Die heb ik een eigen achtergrondkleur gegeven en voorzien van een klokicoon zodat deze makkelijk opvalt.
 
+Ik heb ook de favorietfunctie toegevoegd: een harticoon dat van leeg naar paars gevuld verandert als je een concert opslaat. Daarbij zit een kleine hartslaganimatie voor wat extra leven in de interface.
+
+Onderaan de pagina vind je twee knoppen waarmee je kunt aangeven dat je naar dit concert gaat en matches wilt vinden. Deze zijn ontworpen door Thomas. Verder staat er nog een subtiele link naar Ticketmaster waarmee je direct tickets kunt kopen.
+
+Om vanuit de detailpagina weer terug te gaan naar het overzicht, kun je op het kruisje klikken rechtsboven op de afbeelding. Die knop blijft altijd zichtbaar, zodat je makkelijk terug kunt navigeren.
+
+Thomas
 Later hadden we vanuit de feedback van de feedbacksessie wat extra punten gekregen over de buttons aan de onderkant van de pagina: 
 de twee knoppen hadden niet echt iets met elkaar te makenmaar het leek nu op een toevoegen of afwijzen knop terwijl het een ik ga naar dit concert knop was en het checken of er nog tickets waren dus dit hebben we anders gedaan. 
 Ik heb nu twee knoppen aan elkaar vast gemaakt waarbij je kan aangeven dat je naar een concert gaat en als je dat doet dan word de tweede knop actief waarmee je opzoek kan gaan naar matches bij dit specifieke concert:
@@ -135,6 +210,7 @@ const eventId = req.params.id;
 Dit zorgt ervoor dat het id ook word ingeladen in de url en het tweede stuk code maakt een const aan warmee we op de pagina de relevante informatie opgehaald kan worden vanuit de api met de id van het specifieke concert.
 
 ## Matching/concertMatching
+Thomas
 De matching pagina is in twee delen opgedeelt een post en een get route waarbij we in de get route mensen ophalen waarmee je kan matchen en in de post routes naar de database sturen of je wel of niet wil matchen. 
 
 In de get route wil je alleen gebruikers tonen die binnen je eerder aangegeven voorkeuren valt. Dus we filteren op min/max leeftijd, genres, het gender waar je mee wil matchen en je voorkeur voor een gesproken taal. Als we alleen dit hadden gedaan had je dus ook mensen gekregen die misschien wel binnen jou voorkeuren valt maar val je ook binnen die van hun is dan de vraag. Hiervoor hebben we ook code toegevoegd om te kijken of naast binnen je eigen voorkeuren jij ook binnen die van hun valt.
@@ -196,6 +272,7 @@ if (hasMatchedMe) {
 hierna doe ik dan ook hetzelfde bij de targetUserId wat ikhier doe bij currentUserId
 
 ## Account/profile
+Thomas
 Op de pagina kijken wij of je bent ingelogd omdat je anders geen profiel zou kunnen zien. daarvoor heb ik deze code gebruikt:
 if (!userId || !ObjectId.isValid(userId)) {
   return res.redirect("/");
@@ -252,6 +329,7 @@ Onderaan staat een link naar de profielinstellingen. Deze is bewust niet vormgeg
 
 
 ## Profile settings
+Lynn
 Bovenaan begint het met een blok waar je je profielinstellingen kan zien en aan kan passen, zoals profielfoto en (gebruikers)naam. Daarna komen instellingen die te maken hebben met privacy, beveiliging en andere account-gerelateerde instellingen. Dan komen instellingen over de content/mensen die je te zien krijgt binnen de app. Onderaan kun je uitloggen en staan de support instellingen zoals terms of service en community guidelines.
 Kort gezegd staan de instellingen gerangschikt van persoonlijk (bovenaan) naar globaal (onderaan).
 
